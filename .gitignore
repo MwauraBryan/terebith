@@ -1,0 +1,12 @@
+/node_modules/
+
+# Keep supplier files locally without adding the original template archive to Git.
+/template-reference/
+
+# Runtime configuration and local-only files.
+.env
+.env.*
+!.env.example
+*.log
+Thumbs.db
+.DS_Store
