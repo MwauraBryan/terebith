@@ -48,7 +48,7 @@ require __DIR__ . '/includes/header.php';
                                 </div>
                             </div>
                         </div>
-                        <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.27.jpeg" alt="Safari traveler overlooking the East African savanna" width="1920" height="1000" class="absolute inset-0 w-full h-full object-cover max-sm:object-[70%]" fetchpriority="high" decoding="async">
+                        <img src="assets/images/Home_image.jpeg" alt="Safari traveler overlooking the East African savanna" width="1536" height="1024" class="absolute inset-0 w-full h-full object-cover max-sm:object-[70%]" fetchpriority="high" decoding="async">
                         <div class="absolute right-7.5 bottom-20 flex flex-col gap-2.5 items-center z-1 max-sm:hidden">
                             <span class="block text-white text-2sm font-medium uppercase [writing-mode:tb]">Scroll Down</span>
                             <button type="button" aria-label="Scroll to next section" class="scroll-down-arrow size-12 flex items-center justify-center rounded-full bg-white text-black cursor-pointer" data-scroll-target="#nextSection">
@@ -72,21 +72,22 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                             <h2 class="2xxl:text-10xl lg:text-8xl md:text-5xxl sm:text-4xl text-3xxl uppercase max-w-100">explore with us</h2>
                                         </div>
                                         <div class="sm:mb-10 mb-7.5">
-                                            <span class="xl:text-xl sm:text-lg text-sm font-semibold font-title text-black/20 uppercase block mb-2.5">All packages Include</span>
+                                            <span class="xl:text-xl sm:text-lg text-sm font-semibold font-title text-secondary/70 uppercase block mb-2.5">What We Arrange</span>
                                             <ul class="flex flex-wrap text-secondary grid-2 font-medium mb-7.5">
-                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Travel Insurance</li>
-                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Hotel Booking</li>
-                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Return Flight</li>
-                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Air Tickets</li>
-                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Accommodation</li>
-                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Visa Services</li>
-                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Vehicle Rentals</li>
-                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Vehicle Rentals</li>
+                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Custom Safari Itineraries</li>
+                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">4&times;4 Safari Transport</li>
+                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Lodges &amp; Tented Camps</li>
+                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Experienced Safari Guides</li>
+                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Airport Transfers</li>
+                                                <li class="w-1/2 relative p-1.25 ps-9.5 xl:text-xl text-sm font-normal before:absolute before:left-0 before:bg-no-repeat before:size-7 before:bg-check before:top-1">Multi-Country Planning</li>
                                             </ul>
                                         </div>
-                                        <div class="flex flex-wrap items-center gap-7.5">
-                                            <a href="book-now.html" class="btn btn-primary btn-hover">
-                                                <span>Book Now</span>
+                                        <div class="flex flex-wrap items-center gap-5 sm:gap-7.5">
+                                            <a href="contact-us-1.php" class="btn btn-primary btn-hover">
+                                                <span>Contact Us</span>
+                                            </a>
+                                            <a href="tour-packages.php" class="btn btn-outline-secondary btn-hover">
+                                                <span>Browse Safaris</span>
                                             </a>
                                             <div class="inline-flex items-center gap-3.75">
                                                 <div class="widget-media text-primary">
@@ -112,18 +113,18 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                 <div class="lg:w-1/2 w-full">
                                     <div class="relative max-2xl:flex max-2xl:flex-col max-2xl:gap-5">
                                         <div class="flex items-center justify-start wow fadeInDown" data-wow-delay="1s">
-                                            <div class="-rotate-6 bg-white p-2.5 shadow-1">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg" alt="Sunset view from an airplane" class="w-full">
+                                            <div class="-rotate-6 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
+                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg" alt="Sunset view from an airplane" class="size-full object-cover">
                                             </div>
                                         </div>
-                                        <div class="flex items-center justify-end -mt-12.5 wow fadeInRight" data-wow-delay="1s">
-                                            <div class="rotate-2 bg-white p-2.5 shadow-1">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.15.jpeg" alt="Drummers performing traditional music" class="w-full">
+                                        <div class="flex items-center justify-end sm:-mt-10 wow fadeInRight" data-wow-delay="1s">
+                                            <div class="rotate-2 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
+                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.15.jpeg" alt="Drummers performing traditional music" class="size-full object-cover">
                                             </div>
                                         </div>
-                                        <div class="flex items-center justify-start -mt-12.5 relative">
-                                            <div class="rotate-6 bg-white p-2.5 shadow-1">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(4).jpeg" alt="Traditional cooking over an open fire" class="w-full wow fadeInUp" data-wow-delay="1s">
+                                        <div class="flex items-center justify-start sm:-mt-10 relative">
+                                            <div class="rotate-6 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
+                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(4).jpeg" alt="Traditional cooking over an open fire" class="size-full object-cover wow fadeInUp" data-wow-delay="1s">
                                             </div>
                                         </div>
                                     </div>
@@ -143,7 +144,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
           <div class="xl:w-1/3 w-full">
               <div class="mb-10 relative after:absolute after:top-full after:right-[20%] after:w-px xl:after:h-100 after:h-60 after:bg-white/50 max-xl:after:hidden">
                   <p class="xl:text-xl sm:text-lg text-sm font-medium text-white lg:mb-10 sm:mb-5 mb-2.5">Experience the Perfect Blend of Comfort and Nature, Crafted for Your Ultimate Escape.</p>
-                  <a href="tour-packages.html" class="btn btn-primary btn-hover light">
+                  <a href="tour-packages.php" class="btn btn-primary btn-hover light">
                       <span>View All</span>
                   </a>
               </div>
@@ -161,7 +162,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                   <span class="text-sm font-semibold uppercase text-white/50 duration-500 [.destination-card.active_&]:text-primary">Kenya, East Africa</span>
                               </div>
                               <div class="">
-                                  <a href="trip-details.html" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
+                                  <a href="tour-packages.php" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                           <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                                           <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -182,7 +183,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                   <span class="text-sm font-semibold uppercase text-white/50 duration-500 [.destination-card.active_&]:text-primary">Tanzania, East Africa</span>
                               </div>
                               <div class="">
-                                  <a href="trip-details.html" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
+                                  <a href="tour-packages.php" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                           <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                                           <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -203,7 +204,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                   <span class="text-sm font-semibold uppercase text-white/50 duration-500 [.destination-card.active_&]:text-primary">Kenya, East Africa</span>
                               </div>
                               <div class="">
-                                  <a href="trip-details.html" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
+                                  <a href="tour-packages.php" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                           <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                                           <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -224,7 +225,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                   <span class="text-sm font-semibold uppercase text-white/50 duration-500 [.destination-card.active_&]:text-primary">Tanzania, East Africa</span>
                               </div>
                               <div class="">
-                                  <a href="trip-details.html" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
+                                  <a href="tour-packages.php" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                           <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                                           <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -249,7 +250,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
               <div class="lg:w-[27%] w-full">
                   <div class="mb-10 relative after:absolute after:top-full after:right-[20%] after:w-px xl:after:h-100 after:h-60 after:bg-black/50 max-lg:after:hidden">
                       <p class="xl:text-xl sm:text-lg text-sm font-normal lg:mb-10 sm:mb-5 mb-2.5">Discover East Africa's iconic wildlife, mountain trails, crater landscapes, and Indian Ocean beaches on an unforgettable trip.</p>
-                      <a href="upcoming-trips.html" class="btn btn-primary btn-hover">
+                      <a href="tour-packages.php" class="btn btn-primary btn-hover">
                           <span>View All</span>
                       </a>
                   </div>
@@ -259,7 +260,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
                             <div class="relative tour-card">
-                                <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
+                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
                                     <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.30.jpeg" alt="Elephant beside a safari vehicle" class="size-full object-cover">
                                 </div>
                                 <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
@@ -271,12 +272,12 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                         <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
                                     </div>
                                 </div>
-                                <a href="trip-details.html" class="view-detail"> View<br>Details </a>
+                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="relative tour-card">
-                                <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
+                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
                                     <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.27.jpeg" alt="Safari traveler on the East African plains" class="size-full object-cover">
                                 </div>
                                 <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
@@ -288,12 +289,12 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                         <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
                                     </div>
                                 </div>
-                                <a href="trip-details.html" class="view-detail"> View<br>Details </a>
+                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="relative tour-card">
-                                <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
+                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
                                     <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.37.jpeg" alt="Zebra in the savanna" class="size-full object-cover">
                                 </div>
                                 <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
@@ -305,12 +306,12 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                         <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
                                     </div>
                                 </div>
-                                <a href="trip-details.html" class="view-detail"> View<br>Details </a>
+                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="relative tour-card">
-                                <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
+                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
                                     <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.53.jpeg" alt="Pair of giraffes in East Africa" class="size-full object-cover">
                                 </div>
                                 <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
@@ -322,12 +323,12 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                         <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
                                     </div>
                                 </div>
-                                <a href="trip-details.html" class="view-detail"> View<br>Details </a>
+                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="relative tour-card">
-                                <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
+                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
                                     <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.17.jpeg" alt="Elephants beneath an acacia tree at sunset" class="size-full object-cover">
                                 </div>
                                 <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
@@ -339,12 +340,12 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                         <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
                                     </div>
                                 </div>
-                                <a href="trip-details.html" class="view-detail"> View<br>Details </a>
+                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="relative tour-card">
-                                <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
+                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
                                     <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.19.jpeg" alt="Diver exploring Zanzibar's Indian Ocean waters" class="size-full object-cover">
                                 </div>
                                 <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
@@ -356,7 +357,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                         <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
                                     </div>
                                 </div>
-                                <a href="trip-details.html" class="view-detail"> View<br>Details </a>
+                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
                             </div>
                         </div>
                     </div>
@@ -383,9 +384,9 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                         <div class="mb-2.5 flex-1">
                             <ul class="flex flex-wrap items-center gap-1.25 mb-1.5">
                                 <li class="font-semibold text-xs uppercase">6 Days</li>
-                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.html">5 Nights</a></li>
+                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.php">5 Nights</a></li>
                             </ul>
-                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.html" class="link-hover">Serengeti Migration Safari.</a></h3>
+                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.php" class="link-hover">Serengeti Migration Safari.</a></h3>
                             <div class="flex items-center gap-1.5 mb-2.5">
                                 <ul class="flex items-center gap-0.75">
                                     <li>
@@ -423,7 +424,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                 $1299
                                 <del class="text-base text-black/30 font-normal">$1500</del>
                             </h4>
-                            <a href="tour-packages.html" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
+                            <a href="tour-packages.php" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                                     <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -443,9 +444,9 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                         <div class="mb-2.5 flex-1">
                             <ul class="flex flex-wrap items-center gap-1.25 mb-1.5">
                                 <li class="font-semibold text-xs uppercase">6 Days</li>
-                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.html">5 Nights</a></li>
+                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.php">5 Nights</a></li>
                             </ul>
-                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.html" class="link-hover">Lake Nakuru Rhino Safari.</a></h3>
+                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.php" class="link-hover">Lake Nakuru Rhino Safari.</a></h3>
                             <div class="flex items-center gap-1.5 mb-2.5">
                                 <ul class="flex items-center gap-0.75">
                                     <li>
@@ -483,7 +484,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                 $1299
                                 <del class="text-base text-black/30 font-normal">$1500</del>
                             </h4>
-                            <a href="tour-packages.html" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
+                            <a href="tour-packages.php" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                                     <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -503,9 +504,9 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                         <div class="mb-2.5 flex-1">
                             <ul class="flex flex-wrap items-center gap-1.25 mb-1.5">
                                 <li class="font-semibold text-xs uppercase">6 Days</li>
-                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.html">5 Nights</a></li>
+                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.php">5 Nights</a></li>
                             </ul>
-                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.html" class="link-hover">Ngorongoro Crater Explorer.</a></h3>
+                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.php" class="link-hover">Ngorongoro Crater Explorer.</a></h3>
                             <div class="flex items-center gap-1.5 mb-2.5">
                                 <ul class="flex items-center gap-0.75">
                                     <li>
@@ -543,7 +544,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                 $1299
                                 <del class="text-base text-black/30 font-normal">$1500</del>
                             </h4>
-                            <a href="tour-packages.html" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
+                            <a href="tour-packages.php" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                                     <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -563,9 +564,9 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                         <div class="mb-2.5 flex-1">
                             <ul class="flex flex-wrap items-center gap-1.25 mb-1.5">
                                 <li class="font-semibold text-xs uppercase">6 Days</li>
-                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.html">5 Nights</a></li>
+                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.php">5 Nights</a></li>
                             </ul>
-                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.html" class="link-hover">Zanzibar Coast Escape.</a></h3>
+                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.php" class="link-hover">Zanzibar Coast Escape.</a></h3>
                             <div class="flex items-center gap-1.5 mb-2.5">
                                 <ul class="flex items-center gap-0.75">
                                     <li>
@@ -603,7 +604,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                 $1299
                                 <del class="text-base text-black/30 font-normal">$1500</del>
                             </h4>
-                            <a href="tour-packages.html" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
+                            <a href="tour-packages.php" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                                     <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -614,7 +615,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                 </div>
             </div>
             <div class="card-container xl:w-1/2 w-full mb-5">
-                <a href="tour-packages.html" class="bg-white rounded-xxl flex items-center justify-center p-10 size-full sm:min-h-47.5 min-h-25">
+                <a href="tour-packages.php" class="bg-white rounded-xxl flex items-center justify-center p-10 size-full sm:min-h-47.5 min-h-25">
                     <h4 class="sm:text-4xxl text-2xxl text-center">View All Packages</h4>
                 </a>
             </div>
@@ -638,7 +639,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/tour/style3/img1.png" alt="" class="size-full object-cover">
+                            <img src="assets/images/restaurant.jpg" alt="Local dining and restaurants" class="size-full object-cover">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Restaurants</h3>
@@ -649,7 +650,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/tour/style3/img2.png" alt="" class="size-full object-cover">
+                            <img src="assets/images/sights-to-see.jpg" alt="Sightseeing and iconic landmarks" class="size-full object-cover">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Sightseeing</h3>
@@ -662,7 +663,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/tour/style3/img3.png" alt="" class="size-full object-cover">
+                            <img src="assets/images/lodge.jpg" alt="Safari lodges and places to stay" class="size-full object-cover">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Where to Stay</h3>
@@ -673,7 +674,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/tour/style3/img4.png" alt="" class="size-full object-cover">
+                            <img src="assets/images/maasai_market.jpg" alt="Local shops and boutiques" class="size-full object-cover">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Shops & Boutiques</h3>
@@ -698,7 +699,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/testimonial/large/img1.png" alt="">
+                                <img src="assets/images/portrait1.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -717,7 +718,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/testimonial/large/img2.png" alt="">
+                                <img src="assets/images/portrait2.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -736,7 +737,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/testimonial/large/img3.png" alt="">
+                                <img src="assets/images/portrait3.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -755,7 +756,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/testimonial/large/img1.png" alt="">
+                                <img src="assets/images/portrait1.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -774,7 +775,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/testimonial/large/img2.png" alt="">
+                                <img src="assets/images/portrait2.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -793,7 +794,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/testimonial/large/img3.png" alt="">
+                                <img src="assets/images/portrait3.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -815,32 +816,32 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/testimonial/img1.png" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait1.jpeg" class="size-full object-cover" alt="">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/testimonial/img2.png" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait2.jpeg" class="size-full object-cover" alt="">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/testimonial/img3.png" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait3.jpeg" class="size-full object-cover" alt="">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/testimonial/img1.png" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait1.jpeg" class="size-full object-cover" alt="">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/testimonial/img2.png" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait2.jpeg" class="size-full object-cover" alt="">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/testimonial/img3.png" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait3.jpeg" class="size-full object-cover" alt="">
                         </div>
                     </div>
                 </div>
@@ -858,7 +859,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
           <div class="lg:w-1/3 w-full">
                 <div class="mb-10 relative after:absolute after:top-full after:right-[20%] after:w-px xl:after:h-100 after:h-60 after:bg-black/50 max-lg:after:hidden">
                 <p class="xl:text-xl sm:text-lg text-sm font-normal lg:mb-10 sm:mb-5 mb-2.5">Exciting upcoming trips to beaches, mountains, cities, and wildlife spots. Adventure, culture, and unforgettable memories await you soon!</p>
-                <a href="blog-details.html" class="btn btn-primary btn-hover">
+                <a href="blog.php" class="btn btn-primary btn-hover">
                     <span>View All</span>
                 </a>
             </div>
@@ -866,22 +867,22 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
           <div class="lg:w-2/3 w-full">
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/blog/list/img1.png" alt="" class="size-full object-cover">
+                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.33.jpeg" alt="Lion resting in the East African savanna" class="size-full object-cover">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
                     <span class="rounded-2lg text-sm font-normal px-2.5 py-1.25 bg-[#EBEBEB] text-secondary inline-block mb-3">Mountains</span>
-                        <h3 class="xl:text-3xl text-xl font-medium mb-2.5 uppercase"><a href="blog-details.html">Why Booking with a Travel Agency Saves You Time & Money.</a></h3>
+                        <h3 class="xl:text-3xl text-xl font-medium mb-2.5 uppercase"><a href="blog.php">Why Booking with a Travel Agency Saves You Time & Money.</a></h3>
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/avatar/pic1.png" alt="" class="size-10 rounded-full">
+                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1">
                           <ul class="flex items-center gap-2.5">
-                            <li class="text-base text-black/40 ">By <a href="blog-details.html" class="text-black">Admin</a></li>
+                            <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>
                           </ul>
                         </div>
-                        <a href="blog-details.html" aria-label="Read blog post" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
+                        <a href="blog.php" aria-label="Read blog post" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M7 17L17 7" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                             <path d="M7 7H17V17" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -892,22 +893,22 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
             </div>
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/blog/list/img2.png" alt="" class="size-full object-cover">
+                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.12.05.jpeg" alt="Elephant herd walking across the East African savanna" class="size-full object-cover">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
                     <span class="rounded-2lg text-sm font-normal px-2.5 py-1.25 bg-[#EBEBEB] text-secondary inline-block mb-3">Forest</span>
-                        <h3 class="xl:text-3xl text-xl font-medium mb-2.5 uppercase"><a href="blog-details.html">Hidden Gems: Offbeat Locations You Should Explore This Year.</a></h3>
+                        <h3 class="xl:text-3xl text-xl font-medium mb-2.5 uppercase"><a href="blog.php">Hidden Gems: Offbeat Locations You Should Explore This Year.</a></h3>
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/avatar/pic2.png" alt="" class="size-10 rounded-full">
+                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1">
                           <ul class="flex items-center gap-2.5">
-                            <li class="text-base text-black/40 ">By <a href="blog-details.html" class="text-black">Admin</a></li>
+                            <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>
                           </ul>
                         </div>
-                        <a href="blog-details.html" aria-label="Read blog post" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
+                        <a href="blog.php" aria-label="Read blog post" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M7 17L17 7" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                             <path d="M7 7H17V17" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -918,22 +919,22 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
             </div>
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/blog/list/img3.png" alt="" class="size-full object-cover">
+                    <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16.jpeg" alt="Wildebeest crossing a river on the Maasai Mara and Serengeti plains" class="size-full object-cover">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
                     <span class="rounded-2lg text-sm font-normal px-2.5 py-1.25 bg-[#EBEBEB] text-secondary inline-block mb-3">Desert</span>
-                        <h3 class="xl:text-3xl text-xl font-medium mb-2.5 uppercase"><a href="blog-details.html">Travel Smarter: Essential Tips for Hassle-Free Holidays.</a></h3>
+                        <h3 class="xl:text-3xl text-xl font-medium mb-2.5 uppercase"><a href="blog.php">Travel Smarter: Essential Tips for Hassle-Free Holidays.</a></h3>
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/avatar/pic3.png" alt="" class="size-10 rounded-full">
+                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1">
                           <ul class="flex items-center gap-2.5">
-                            <li class="text-base text-black/40 ">By <a href="blog-details.html" class="text-black">Admin</a></li>
+                            <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>
                           </ul>
                         </div>
-                        <a href="blog-details.html" aria-label="Read blog post" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
+                        <a href="blog.php" aria-label="Read blog post" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M7 17L17 7" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                             <path d="M7 7H17V17" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

@@ -1,50 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    
-    <!-- PAGE TITLE HERE -->
-    <title>Terebinth Safaris - Kenya and East Africa Safaris</title>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="author" content="Terebinth Safaris">
-    <meta name="robots" content="index, follow">
-    <meta name="format-detection" content="telephone=no">
-
-    <meta name="keywords" content="Terebinth Safaris, travel agency Tailwind CSS template, tour operator website, holiday booking template, travel website design, tourism Tailwind CSS theme, responsive travel template, destination showcase website, tour package template, Terebinth Safaris">
-    <meta name="description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-
-	<!-- CANONICAL URL -->
-	<link rel="canonical" href="/under-construction.html">
-
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Terebinth Safaris - Kenya and East Africa Safaris">
-    <meta property="og:description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-    <meta property="og:image" content="/social-image.png">
-    <meta property="og:url" content="/index.html">
-	<meta property="og:site_name" content="Terebinth Safaris">
-
-    <!-- TWITTER META -->
-    <meta name="twitter:title" content="Terebinth Safaris - Kenya and East Africa Safaris">
-    <meta name="twitter:description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-    <meta name="twitter:image" content="/social-image.png">
-    <meta name="twitter:card" content="summary_large_image">
-
-    <!-- MOBILE SPECIFIC -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- FAVICONS ICON -->
-    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
-    <link rel="preload" href="assets/icons/font-awesome/css/all.min.css" onload="this.rel='stylesheet'" as="style">
-    <link rel="preload" href="assets/icons/line-awesome/css/line-awesome.min.css" onload="this.rel='stylesheet'" as="style">
-    <link rel="preload" href="assets/icons/feather/css/iconfont.css" onload="this.rel='stylesheet'" as="style">
-    <link rel="preload" href="assets/vendor/swiper/swiper-bundle.min.css" onload="this.rel='stylesheet'" as="style">
-    <link rel="stylesheet" href="assets/css/style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-</head>
+<?php
+require __DIR__ . '/includes/head.php';
+?>
 <body>
     <div class="page-wraper">
 
@@ -58,8 +14,8 @@
             <div class="h-screen bg-no-repeat bg-center bg-cover after:absolute after:inset-0 after:bg-black/20" style="background-image: url(assets/images/background/bg6.png);">
                 <div class="relative z-1 flex flex-col h-full">
                     <div class="lg:py-7.5 py-5 lg:px-20 sm:px-10 px-4 w-full">
-                        <div class="w-45">
-                            <a href="index.html"><img loading="lazy" src="assets/images/logo-white.svg" alt="logo" width="400" height="120"></a>
+                        <div class="w-45 overflow-hidden rounded-md bg-white">
+                            <a href="index.html"><img loading="lazy" src="assets/images/logo/logo3.png" alt="Terebinth Safaris" width="1493" height="640"></a>
                         </div>
                     </div>
                     <div class="text-center flex-1 flex flex-col justify-center sm:p-5 p-4 max-w-250 mx-auto">

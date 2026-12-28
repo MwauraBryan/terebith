@@ -29,34 +29,28 @@ function deleteCookie(cname) {
 /* ----------------------------
    Contact & Subscription Forms
 ----------------------------- */
+function renderContactFormMessage(container, success, message) {
+  if (!container) return;
+
+  const alert = document.createElement('div');
+  alert.className = success
+    ? 'gen alert dz-alert alert-success'
+    : 'err alert dz-alert alert-danger';
+  alert.setAttribute('role', success ? 'status' : 'alert');
+  alert.textContent = message;
+  container.replaceChildren(alert);
+}
+
 function contactForm() {
-
-  // reCAPTCHA callbacks
-  window.verifyRecaptchaCallback = function (response) {
-    const recaptchaInput = document.querySelector('input[data-recaptcha]');
-    if (recaptchaInput) {
-      recaptchaInput.value = response;
-      recaptchaInput.dispatchEvent(new Event('change'));
-    }
-  };
-
-  window.expiredRecaptchaCallback = function () {
-    const recaptchaInput = document.querySelector('input[data-recaptcha]');
-    if (recaptchaInput) {
-      recaptchaInput.value = "";
-      recaptchaInput.dispatchEvent(new Event('change'));
-    }
-  };
-
   // Contact form handler
   document.querySelectorAll('.dzForm').forEach(form => {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
-      const msgContainer = document.querySelector('.dzFormMsg');
-      if (msgContainer) {
-        msgContainer.innerHTML = '<div class="gen alert dz-alert alert-success">Submitting..</div>';
-      }
+      const msgContainer = form.querySelector('.dzFormMsg');
+      const submitButton = form.querySelector('button[type="submit"]');
+      renderContactFormMessage(msgContainer, true, 'Sending your message...');
+      if (submitButton) submitButton.disabled = true;
 
       const formData = new FormData(form);
       const actionUrl = form.getAttribute('action');
@@ -66,25 +60,31 @@ function contactForm() {
         body: new URLSearchParams(formData),
         headers: { 'Accept': 'application/json' }
       })
-        .then(response => response.json())
+        .then(async response => {
+          const dzRes = await response.json();
+          if (!dzRes || typeof dzRes.status !== 'number' || typeof dzRes.msg !== 'string') {
+            throw new Error('Invalid contact form response');
+          }
+          return dzRes;
+        })
         .then(dzRes => {
-          let msgHtml = '';
-          if (dzRes.status === 1) {
-            msgHtml = `<div class="gen alert dz-alert alert-success">${dzRes.msg}</div>`;
-          } else {
-            msgHtml = `<div class="err alert dz-alert alert-danger">${dzRes.msg}</div>`;
-          }
+          const success = dzRes.status === 1;
+          renderContactFormMessage(msgContainer, success, dzRes.msg);
 
-          if (msgContainer) {
-            msgContainer.innerHTML = msgHtml;
-            setTimeout(() => {
-              const alert = msgContainer.querySelector('.alert');
-              if (alert) alert.style.display = 'none';
-            }, 5000);
+          if (success) {
+            form.reset();
+            if (typeof grecaptcha !== 'undefined') grecaptcha.reset();
           }
-
-          form.reset();
-          if (typeof grecaptcha !== 'undefined') grecaptcha.reset();
+        })
+        .catch(() => {
+          renderContactFormMessage(
+            msgContainer,
+            false,
+            "We couldn't send your message. Email info@terebinth-safaris.com or call +254 791 152 713."
+          );
+        })
+        .finally(() => {
+          if (submitButton) submitButton.disabled = false;
         });
     });
   });

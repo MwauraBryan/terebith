@@ -69,10 +69,18 @@ const plexify = function () {
     const accordions = container.querySelectorAll(".myAccordion");
     if (!accordions.length) return;
 
-    const closeAll = (accordion) => {
-      accordion
-        .querySelectorAll(".accordion-item.is-open")
-        .forEach((item) => item.classList.remove("is-open"));
+    const setOpen = (item, isOpen) => {
+      const header = item.querySelector(".accordion-header");
+      const arrow = header?.querySelector(".arrow");
+      const content = item.querySelector(".accordion-content");
+
+      item.classList.toggle("is-open", isOpen);
+      header?.classList.toggle("open", isOpen);
+      header?.setAttribute("aria-expanded", String(isOpen));
+      arrow?.classList.toggle("active", isOpen);
+      content?.classList.toggle("active", isOpen);
+      content?.setAttribute("aria-hidden", String(!isOpen));
+      if (content) content.style.maxHeight = isOpen ? `${content.scrollHeight}px` : "0px";
     };
 
     const getHeader = (e, accordion) => {
@@ -81,8 +89,12 @@ const plexify = function () {
     };
 
     accordions.forEach((accordion) => {
-      if (accordion.dataset.bound === "true") return;
-      accordion.dataset.bound = "true";
+      if (accordion.dataset.customAccordionBound === "true") return;
+      accordion.dataset.customAccordionBound = "true";
+
+      accordion.querySelectorAll(".accordion-item").forEach((item) => {
+        setOpen(item, item.classList.contains("is-open") || item.querySelector(".accordion-header.open") !== null);
+      });
 
       accordion.addEventListener("click", (e) => {
         const header = getHeader(e, accordion);
@@ -91,10 +103,10 @@ const plexify = function () {
         const item = header.parentElement;
         const isOpen = item.classList.contains("is-open");
 
-        closeAll(accordion);
+        accordion.querySelectorAll(".accordion-item").forEach((accordionItem) => setOpen(accordionItem, false));
 
         if (!isOpen) {
-          item.classList.add("is-open");
+          setOpen(item, true);
         }
       });
     });
@@ -692,8 +704,12 @@ const plexify = function () {
 };
 
   const setActiveLinkFromURL = (links) => {
-    const currentPath =
-      window.location.pathname.split("/").pop().toLowerCase() || "index.html";
+    let currentPath =
+      window.location.pathname.split("/").pop().toLowerCase() || "index.php";
+
+    if (currentPath === "trip-details.php" || currentPath === "trip-details-2.php") {
+      currentPath = "tour-packages.php";
+    }
 
     links.forEach((link) => {
       const linkPath = link.getAttribute("href").split("/").pop().toLowerCase();
@@ -708,6 +724,7 @@ const plexify = function () {
     clearActiveStates(nav);
 
     link.classList.add("active");
+    link.setAttribute("aria-current", "page");
 
     let parentLi = link.closest("li");
 
@@ -721,7 +738,9 @@ const plexify = function () {
 
     const topLi = link.closest(".navbar-nav > li");
     topLi?.classList.add("active");
-    topLi?.querySelector(":scope > .nav-link")?.classList.add("active");
+    const topLink = topLi?.querySelector(":scope > .nav-link");
+    topLink?.classList.add("active");
+    topLink?.setAttribute("aria-current", "page");
   };
 
 
@@ -729,6 +748,9 @@ const plexify = function () {
     nav
       .querySelectorAll(".active")
       .forEach((el) => el.classList.remove("active"));
+    nav
+      .querySelectorAll("[aria-current='page']")
+      .forEach((el) => el.removeAttribute("aria-current"));
   };
 
   const initIndicator = ({ wrapper, indicator, links }) => {
@@ -767,6 +789,33 @@ const plexify = function () {
 
   if (lastActiveTopLink) {
     moveIndicator(lastActiveTopLink);
+  }
+
+  window.addEventListener("resize", () => {
+    if (lastActiveTopLink) {
+      moveIndicator(lastActiveTopLink);
+    }
+  });
+
+  const toggler = document.querySelector(".xmenu-toggler");
+  const headerNav = document.querySelector(".header-nav");
+  if (toggler && headerNav) {
+    const syncExpanded = () => {
+      toggler.setAttribute(
+        "aria-expanded",
+        headerNav.classList.contains("show") ? "true" : "false"
+      );
+    };
+
+    const observer = new MutationObserver(syncExpanded);
+    observer.observe(headerNav, { attributes: true, attributeFilter: ["class"] });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && headerNav.classList.contains("show")) {
+        document.querySelector(".menu-close")?.click();
+        toggler.focus();
+      }
+    });
   }
 };
 
@@ -957,4 +1006,39 @@ window.addEventListener("resize", function () {
 
 document.addEventListener("DOMContentLoaded", function () {
   plexify().init();
+
+  const conn = navigator.connection;
+  if (!conn || (!conn.saveData && !/2g/.test(conn.effectiveType || ""))) {
+    const prefetched = new Set();
+    const prefetchLink = (link) => {
+      if (!link || !link.href || link.origin !== window.location.origin) return;
+      if (link.hash && link.pathname === window.location.pathname) return;
+      if (!/\.php($|\?)/.test(link.pathname) && link.pathname !== "/") return;
+      if (prefetched.has(link.href)) return;
+      prefetched.add(link.href);
+
+      const hint = document.createElement("link");
+      hint.rel = "prefetch";
+      hint.as = "document";
+      hint.href = link.href;
+      document.head.appendChild(hint);
+    };
+
+    document.addEventListener(
+      "pointerenter",
+      (e) => {
+        const target = e.target instanceof Element ? e.target.closest("a[href]") : null;
+        if (target) prefetchLink(target);
+      },
+      true
+    );
+    document.addEventListener(
+      "touchstart",
+      (e) => {
+        const target = e.target instanceof Element ? e.target.closest("a[href]") : null;
+        if (target) prefetchLink(target);
+      },
+      { capture: true, passive: true }
+    );
+  }
 });

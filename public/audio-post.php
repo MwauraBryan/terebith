@@ -1,51 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    
-    <!-- PAGE TITLE HERE -->
-    <title>Terebinth Safaris - Kenya and East Africa Safaris</title>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="author" content="Terebinth Safaris">
-    <meta name="robots" content="index, follow">
-    <meta name="format-detection" content="telephone=no">
-
-    <meta name="keywords" content="Terebinth Safaris, travel agency Tailwind CSS template, tour operator website, holiday booking template, travel website design, tourism Tailwind CSS theme, responsive travel template, destination showcase website, tour package template, Terebinth Safaris">
-    <meta name="description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-
-	<!-- CANONICAL URL -->
-	<link rel="canonical" href="/audio-post.html">
-
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Terebinth Safaris - Kenya and East Africa Safaris">
-    <meta property="og:description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-    <meta property="og:image" content="/social-image.png">
-    <meta property="og:url" content="/index.html">
-	<meta property="og:site_name" content="Terebinth Safaris">
-
-    <!-- TWITTER META -->
-    <meta name="twitter:title" content="Terebinth Safaris - Kenya and East Africa Safaris">
-    <meta name="twitter:description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-    <meta name="twitter:image" content="/social-image.png">
-    <meta name="twitter:card" content="summary_large_image">
-
-    <!-- MOBILE SPECIFIC -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- FAVICONS ICON -->
-    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
-
-    <link rel="preload" href="assets/icons/font-awesome/css/all.min.css" onload="this.rel='stylesheet'" as="style">
-    <link rel="preload" href="assets/icons/line-awesome/css/line-awesome.min.css" onload="this.rel='stylesheet'" as="style">
-    <link rel="preload" href="assets/icons/feather/css/iconfont.css" onload="this.rel='stylesheet'" as="style">
-    <link rel="preload" href="assets/vendor/swiper/swiper-bundle.min.css" onload="this.rel='stylesheet'" as="style">
-    <link rel="stylesheet" href="assets/css/style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-</head>
+<?php
+require __DIR__ . '/includes/head.php';
+?>
 <body>
     <div class="page-wraper">
 
@@ -91,14 +46,14 @@
 									<h4 class="text-xl uppercase">Category</h4>
 								</div>
 								<ul>
-									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog-grid.html">Acupressure</a> (10)</li>
-									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog-grid.html">Allgemein</a> (5)</li>
-									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog-grid.html">Blood</a> (17)</li>
-									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog-grid.html">Food</a> (13)</li>
-									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog-grid.html">Health</a> (06)</li> 
-									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog-grid.html">Mental Health</a> (17)</li> 
-									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog-grid.html">Therapy</a> (13)</li> 
-									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog-grid.html">Walking</a> (06)</li>
+									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog.html">Acupressure</a> (10)</li>
+									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog.html">Allgemein</a> (5)</li>
+									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog.html">Blood</a> (17)</li>
+									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog.html">Food</a> (13)</li>
+									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog.html">Health</a> (06)</li>
+									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog.html">Mental Health</a> (17)</li>
+									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog.html">Therapy</a> (13)</li>
+									<li class="relative py-2.5 pl-6.25 text-2xs text-secondary text-right font-medium before:content-['\e829'] before:text-primary before:absolute before:left-0 before:font-['feather'] before:font-light before:text-lg before:top-2.25"><a class="float-left text-2sm text-bodycolor" href="blog.html">Walking</a> (06)</li>
 								</ul>
 							</div>
 							<div class="sm:mb-11.25 mb-5 recent-posts-entry">
@@ -113,7 +68,7 @@
 										<div class="relative ml-4">
 											<div class="mb-1">
 												<ul>
-													<li class="text-2xs text-secondary font-medium uppercase mb-2"><a href="blog-grid.html">03 August 2025</a></li>
+													<li class="text-2xs text-secondary font-medium uppercase mb-2"><a href="blog.html">03 August 2025</a></li>
 												</ul>
 											</div>
 											<h6 class="font-medium text-base"><a href="blog-details.html">The Art of Managing Business and Patient Care</a></h6>
@@ -126,7 +81,7 @@
 										<div class="relative ml-4">
 											<div class="mb-1">
 												<ul>
-													<li class="text-2xs text-secondary font-medium uppercase mb-2"><a href="blog-grid.html">03 August 2025</a></li>
+													<li class="text-2xs text-secondary font-medium uppercase mb-2"><a href="blog.html">03 August 2025</a></li>
 												</ul>
 											</div>
 											<h6 class="font-medium text-base"><a href="blog-details.html">The Art of Managing Business and Patient Care</a></h6>
@@ -139,7 +94,7 @@
 										<div class="relative ml-4">
 											<div class="mb-1">
 												<ul>
-													<li class="text-2xs text-secondary font-medium uppercase mb-2"><a href="blog-grid.html">03 August 2025</a></li>
+													<li class="text-2xs text-secondary font-medium uppercase mb-2"><a href="blog.html">03 August 2025</a></li>
 												</ul>
 											</div>
 											<h6 class="font-medium text-base"><a href="blog-details.html">The Art of Managing Business and Patient Care</a></h6>
@@ -152,14 +107,14 @@
 									<h4 class="text-xl uppercase">Tags</h4>
 								</div>
 								<div class="tagcloud"> 
-									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog-grid.html">Acupressure</a>
-									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog-grid.html">Allgemein</a>
-									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog-grid.html">Blood</a>
-									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog-grid.html">Food</a>
-									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog-grid.html">Health</a>
-									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog-grid.html">Mental Health</a>
-									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog-grid.html">Therapy</a>
-									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog-grid.html">Walking</a>
+									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog.html">Acupressure</a>
+									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog.html">Allgemein</a>
+									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog.html">Blood</a>
+									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog.html">Food</a>
+									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog.html">Health</a>
+									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog.html">Mental Health</a>
+									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog.html">Therapy</a>
+									<a class="relative py-2.5 px-3.75 inline-block text-sm text-secondary leading-[1.4] rounded-6xl mr-2 mb-2.5 border border-secondary/10 hover:border-primary hover:bg-primary" href="blog.html">Walking</a>
 								</div>
 							</div>
 						</aside>

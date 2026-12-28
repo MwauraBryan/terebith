@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://terebinth-safaris.com/sitemap.xml

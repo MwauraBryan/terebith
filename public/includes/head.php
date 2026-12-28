@@ -1,48 +1,48 @@
+<?php
+require_once __DIR__ . '/seo.php';
+
+$pageSeo = getPageSeo(basename($_SERVER['SCRIPT_NAME'] ?? ''));
+$canonicalUrl = $pageSeo['canonical'] === null ? null : SEO_SITE_URL . $pageSeo['canonical'];
+$escapedTitle = htmlspecialchars($pageSeo['title'], ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+$escapedDescription = htmlspecialchars($pageSeo['description'], ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+$robotsDirective = $canonicalUrl === null ? 'noindex, follow' : 'index, follow';
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
-    <!-- PAGE TITLE HERE -->
-    <title>Terebinth Safaris - Kenya and East Africa Safaris</title>
-
+    <title><?= $escapedTitle; ?></title>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="author" content="Terebinth Safaris">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="<?= $robotsDirective; ?>">
     <meta name="format-detection" content="telephone=no">
-
-    <meta name="keywords" content="Terebinth Safaris, travel agency Tailwind CSS template, tour operator website, holiday booking template, travel website design, tourism Tailwind CSS theme, responsive travel template, destination showcase website, tour package template, Terebinth Safaris">
-    <meta name="description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-
-	<!-- CANONICAL URL -->
-	<link rel="canonical" href="/index.html">
-
+    <meta name="description" content="<?= $escapedDescription; ?>">
+    <?php if ($canonicalUrl !== null): ?>
+        <link rel="canonical" href="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); ?>">
+    <?php endif; ?>
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Terebinth Safaris - Kenya and East Africa Safaris">
-    <meta property="og:description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-    <meta property="og:image" content="/social-image.png">
-    <meta property="og:url" content="/index.html">
-	<meta property="og:site_name" content="Terebinth Safaris">
-
-    <!-- TWITTER META -->
-    <meta name="twitter:title" content="Terebinth Safaris - Kenya and East Africa Safaris">
-    <meta name="twitter:description" content="Terebinth Safaris is a modern Travel Agency Tailwind CSS Template designed for travel agencies, tour operators, and holiday planners. Featuring a clean UI, responsive layout, and customizable components to showcase destinations, tour packages, and travel services professionally.">
-    <meta name="twitter:image" content="/social-image.png">
+    <meta property="og:title" content="<?= $escapedTitle; ?>">
+    <meta property="og:description" content="<?= $escapedDescription; ?>">
+    <meta property="og:image" content="<?= SEO_DEFAULT_IMAGE; ?>">
+    <meta property="og:image:alt" content="Safari traveler overlooking the East African savanna">
+    <?php if ($canonicalUrl !== null): ?>
+        <meta property="og:url" content="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); ?>">
+    <?php endif; ?>
+    <meta property="og:site_name" content="Terebinth Safaris">
     <meta name="twitter:card" content="summary_large_image">
-
-    <!-- MOBILE SPECIFIC -->
+    <meta name="twitter:title" content="<?= $escapedTitle; ?>">
+    <meta name="twitter:description" content="<?= $escapedDescription; ?>">
+    <meta name="twitter:image" content="<?= SEO_DEFAULT_IMAGE; ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- FAVICONS ICON -->
     <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'post-catalogue.php'): ?>
+        <link rel="stylesheet" href="assets/vendor/star-rating/css/star-rating.min.css">
+    <?php endif; ?>
     <link rel="preload" href="assets/icons/font-awesome/css/all.min.css" onload="this.rel='stylesheet'" as="style">
     <link rel="preload" href="assets/icons/line-awesome/css/line-awesome.min.css" onload="this.rel='stylesheet'" as="style">
     <link rel="preload" href="assets/icons/feather/css/iconfont.css" onload="this.rel='stylesheet'" as="style">
     <link rel="preload" href="assets/vendor/swiper/swiper-bundle.min.css" onload="this.rel='stylesheet'" as="style">
     <link rel="stylesheet" href="assets/css/style.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-
 </head>
