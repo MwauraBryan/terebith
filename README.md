@@ -34,6 +34,24 @@ docker run --rm -p 127.0.0.1:8000:8000 -v "${PWD}:/workspace" -w /workspace php:
 
 Open `http://127.0.0.1:8000`. The PHP development server does not process Apache `.htaccess` rules; legacy `.html` URLs use redirect stubs, while production Apache deployments should enable `mod_rewrite` and allow `.htaccess` overrides.
 
+## Vercel preview deployment
+
+Import the repository into Vercel with the project root set to the repository
+root. The included `vercel.json` selects the PHP community runtime and runs
+`npm run build:vercel`. The build publishes static assets separately from the
+PHP entry point. Existing Apache and local PHP entry points remain in place.
+
+For a local build check, run `npm run build:vercel`. The generated
+`.vercel-static/` directory is disposable and excluded from Git.
+
+The selected `vercel-php` runtime is community-maintained and its repository
+is archived. Vercel now documents a [container-based PHP option](https://vercel.com/kb/guide/deploy-php-on-vercel-with-docker).
+Treat this configuration as a preview until a Vercel deployment is verified.
+PHP file sessions may not persist across serverless instances, so the contact
+form needs a deployment-compatible session setup and an end-to-end test before
+production use. Configure the email environment variables in the hosting
+dashboard. Existing canonical URLs still point to the production domain.
+
 ## Email configuration
 
 The SMTP contact handler requires these server environment variables:

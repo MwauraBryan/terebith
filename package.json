@@ -1,5 +1,6 @@
 {
 	"scripts": {
+    "build:vercel": "node scripts/build-vercel.mjs",
 		"test": "echo \"Error: no test specified\" && exit 1",
 		"preinstall": "npx npm-force-resolutions",
 		"dev": "npx @tailwindcss/cli -i ./public/assets/css/tailwind.css -o ./public/assets/css/style.css --watch"
