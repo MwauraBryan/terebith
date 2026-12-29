@@ -25,7 +25,7 @@ require __DIR__ . '/includes/header.php';
                             </div>
                         </div>
                         <img src="assets/images/home-hero-960.jpg"
-                             srcset="assets/images/home-hero-640.jpg 640w, assets/images/home-hero-960.jpg 960w, assets/images/home-hero-1280.jpg 1280w, assets/images/Home_image.jpeg 1536w"
+                             srcset="assets/images/home-hero-640.jpg 640w, assets/images/home-hero-960.jpg 960w, assets/images/home-hero-1024.jpg 1024w, assets/images/home-hero-1200.jpg 1200w, assets/images/home-hero-1280.jpg 1280w, assets/images/Home_image.jpeg 1536w"
                              sizes="100vw" alt="Safari traveler overlooking the East African savanna" width="1536" height="1024"
                              class="absolute inset-0 w-full h-full object-cover max-sm:object-[70%]" loading="eager" fetchpriority="high" decoding="async">
                         <div class="absolute right-7.5 bottom-20 flex flex-col gap-2.5 items-center z-1 max-sm:hidden">
@@ -93,17 +93,17 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                     <div class="relative max-2xl:flex max-2xl:flex-col max-2xl:gap-5">
                                         <div class="flex items-center justify-start wow fadeInDown" data-wow-delay="1s">
                                             <div class="-rotate-6 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
-                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg', 'auto, (min-width: 992px) 300px, 100vw'); ?> alt="Sunset view from an airplane" class="size-full object-cover" loading="lazy" decoding="async">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg', 'auto, (min-width: 992px) 440px, 100vw'); ?> alt="Sunset view from an airplane" class="size-full object-cover" loading="lazy" decoding="async">
                                             </div>
                                         </div>
                                         <div class="flex items-center justify-end sm:-mt-10 wow fadeInRight" data-wow-delay="1s">
                                             <div class="rotate-2 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.15.jpeg" alt="Drummers performing traditional music" class="size-full object-cover" loading="lazy" decoding="async">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.15.jpeg', 'auto, (min-width: 992px) 440px, 100vw'); ?> alt="Drummers performing traditional music" class="size-full object-cover" loading="lazy" decoding="async">
                                             </div>
                                         </div>
                                         <div class="flex items-center justify-start sm:-mt-10 relative">
                                             <div class="rotate-6 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(4).jpeg" alt="Traditional cooking over an open fire" class="size-full object-cover wow fadeInUp" data-wow-delay="1s" loading="lazy" decoding="async">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(4).jpeg', 'auto, (min-width: 992px) 440px, 100vw'); ?> alt="Traditional cooking over an open fire" class="size-full object-cover wow fadeInUp" data-wow-delay="1s" loading="lazy" decoding="async">
                                             </div>
                                         </div>
                                     </div>
@@ -168,12 +168,12 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
             <div class="lg:w-[73%] w-full">
                 <div class="swiper tour-swiper">
                     <div class="swiper-wrapper">
-                        <?php foreach (array('maasai-mara-private-safari', 'maasai-mara-serengeti-migration', 'tanzania-photographic-safari', 'chimpanzee-gorilla-safari', 'zanzibar-island-escape', 'kenya-tanzania-budget-safari') as $slug): $tour = $homeTours[$slug]; $cardImage = tourCardImageSources($tour); ?>
+                        <?php foreach (array('maasai-mara-private-safari', 'maasai-mara-serengeti-migration', 'tanzania-photographic-safari', 'chimpanzee-gorilla-safari', 'zanzibar-island-escape', 'kenya-tanzania-budget-safari') as $slug): $tour = $homeTours[$slug]; $cardImage = tourPortraitCardSources($tour); ?>
                         <div class="swiper-slide">
                             <div class="relative tour-card">
                                 <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:z-1 before:bg-linear-to-b before:from-transparent before:to-black/80">
                                     <img src="<?= tourEscape($cardImage['src']); ?>" srcset="<?= tourEscape($cardImage['srcset']); ?>"
-                                         sizes="auto, (min-width: 992px) 30vw, 70vw" width="480" height="384" alt="" loading="lazy" decoding="async" class="size-full object-cover">
+                                         sizes="auto, (min-width: 992px) 30vw, 70vw" width="320" height="400" alt="" loading="lazy" decoding="async" class="size-full object-cover">
                                 </div>
                                 <div class="home-featured-caption">
                                     <h3><?= tourEscape($tour['title']); ?></h3>

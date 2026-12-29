@@ -13,7 +13,7 @@ require __DIR__ . '/includes/head.php';
                 <main class="page-content">
                     <!-- Hero Banner -->
                     <section class="2xxl:min-h-140 lg:min-h-115 sm:min-h-95 min-h-80 flex items-center justify-center text-center relative pt-20 before:absolute before:inset-0 before:z-1 before:bg-[#112218]/55">
-                        <img src="assets/images/home-hero-960.jpg" srcset="assets/images/home-hero-640.jpg 640w, assets/images/home-hero-960.jpg 960w, assets/images/home-hero-1280.jpg 1280w, assets/images/Home_image.jpeg 1536w"
+                        <img src="assets/images/home-hero-960.jpg" srcset="assets/images/home-hero-640.jpg 640w, assets/images/home-hero-960.jpg 960w, assets/images/home-hero-1024.jpg 1024w, assets/images/home-hero-1200.jpg 1200w, assets/images/home-hero-1280.jpg 1280w, assets/images/Home_image.jpeg 1536w"
                              sizes="100vw" width="1536" height="1024" alt="" loading="eager" fetchpriority="high" decoding="async" class="absolute inset-0 size-full object-cover">
                         <div class="container relative z-1 py-12 max-w-210 mx-auto">
                             <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-[#C8F31D] mb-3">Kenyan-Based Safari Operator</p>

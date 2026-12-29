@@ -17,6 +17,10 @@ for (const page of ['about-us-1.php', 'contact-us-1.php']) {
 }
 const articles = JSON.parse(await readFile('content/articles.json', 'utf8'));
 for (const article of articles) urls.add(article.image);
+for (const name of [
+  'assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.15.jpeg',
+  'assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(4).jpeg'
+]) urls.add(name);
 const portraits = ['portrait1.jpeg', 'portrait2.jpeg', 'portrait3.jpeg'];
 for (const name of ['restaurant.jpg', 'lodge.jpg', 'maasai_market.jpg', ...portraits]) {
   urls.add('assets/images/' + name);

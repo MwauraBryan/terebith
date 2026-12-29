@@ -126,6 +126,18 @@ function tourDetailImageSources(array $tour): array
     return ['src' => $src, 'srcset' => implode(', ', $sources), 'width' => $width, 'height' => $height];
 }
 
+function tourPortraitCardSources(array $tour): array
+{
+    $dimensions = tourDetailImageSources($tour);
+    $maxWidth = min(640, $dimensions['width'], (int) ($dimensions['height'] * 0.8));
+    $base = 'assets/images/tour-portraits/' . pathinfo($tour['image'], PATHINFO_FILENAME);
+    $sources = [];
+    foreach (array_unique([320, 480, $maxWidth]) as $width) {
+        if ($width <= $maxWidth) $sources[] = $base . '-' . $width . '.jpg ' . $width . 'w';
+    }
+    return ['src' => $base . '-' . min(320, $maxWidth) . '.jpg', 'srcset' => implode(', ', $sources)];
+}
+
 function tourPriceLabel(array $tour)
 {
     if (!isset($tour['priceUsd']) || !is_numeric($tour['priceUsd'])) {
