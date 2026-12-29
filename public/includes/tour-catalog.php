@@ -74,6 +74,56 @@ function tourEscape($value)
     return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
+function tourCardImageSources(array $tour): array
+{
+    $base = 'assets/images/tour-cards/' . pathinfo($tour['image'], PATHINFO_FILENAME);
+    $widths = [480, 640];
+    if (in_array($tour['slug'], ['tanzania-photographic-safari', 'egypt-kenya-tanzania-adventure'], true)) {
+        $widths[] = 800;
+    }
+    $sources = [];
+    foreach ($widths as $width) {
+        $sources[] = $base . '-' . $width . '.jpg ' . $width . 'w';
+    }
+    return ['src' => $base . '-480.jpg', 'srcset' => implode(', ', $sources)];
+}
+
+function tourDetailImageSources(array $tour): array
+{
+    // Intrinsic dimensions of the original photographs.
+    $dimensions = [
+        'tanzania-photographic-safari' => [2400, 1200],
+        'kenya-tanzania-budget-safari' => [678, 452],
+        'kilimanjaro-wildlife-safari' => [727, 422],
+        'rwanda-uganda-discovery' => [678, 452],
+        'egypt-kenya-tanzania-adventure' => [1600, 1041],
+        'maasai-mara-private-safari' => [698, 440],
+        'maasai-mara-serengeti-safari' => [678, 452],
+        'chimpanzee-gorilla-safari' => [672, 456],
+        'maasai-mara-lake-naivasha' => [680, 451],
+        'zanzibar-island-escape' => [640, 479],
+        'maasai-mara-serengeti-migration' => [701, 438],
+        'rwanda-highlights' => [712, 431],
+        'east-africa-grand-discovery' => [683, 449],
+        'kilimanjaro-safari-zanzibar' => [679, 452],
+    ];
+    [$width, $height] = $dimensions[$tour['slug']];
+    $name = pathinfo($tour['image'], PATHINFO_FILENAME);
+    $cardBase = 'assets/images/tour-cards/' . $name;
+    $detailBase = 'assets/images/tour-details/' . $name;
+    $sources = [$cardBase . '-480.jpg 480w', $cardBase . '-640.jpg 640w'];
+    $src = $cardBase . '-640.jpg';
+    if ($width > 800) {
+        $sources[] = $cardBase . '-800.jpg 800w';
+        $sources[] = $detailBase . '-960.jpg 960w';
+        $sources[] = $detailBase . '-1440.jpg 1440w';
+        $src = $detailBase . '-960.jpg';
+    } elseif ($width > 640) {
+        $sources[] = $tour['image'] . ' ' . $width . 'w';
+    }
+    return ['src' => $src, 'srcset' => implode(', ', $sources), 'width' => $width, 'height' => $height];
+}
+
 function tourPriceLabel(array $tour)
 {
     if (!isset($tour['priceUsd']) || !is_numeric($tour['priceUsd'])) {

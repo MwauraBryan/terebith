@@ -24,7 +24,10 @@ require __DIR__ . '/includes/header.php';
                                 </div>
                             </div>
                         </div>
-                        <img src="assets/images/Home_image.jpeg" alt="Safari traveler overlooking the East African savanna" width="1536" height="1024" class="absolute inset-0 w-full h-full object-cover max-sm:object-[70%]" fetchpriority="high" decoding="async">
+                        <img src="assets/images/home-hero-960.jpg"
+                             srcset="assets/images/home-hero-640.jpg 640w, assets/images/home-hero-960.jpg 960w, assets/images/home-hero-1280.jpg 1280w, assets/images/Home_image.jpeg 1536w"
+                             sizes="100vw" alt="Safari traveler overlooking the East African savanna" width="1536" height="1024"
+                             class="absolute inset-0 w-full h-full object-cover max-sm:object-[70%]" loading="eager" fetchpriority="high" decoding="async">
                         <div class="absolute right-7.5 bottom-20 flex flex-col gap-2.5 items-center z-1 max-sm:hidden">
                             <span class="block text-white text-2sm font-medium uppercase [writing-mode:tb]">Scroll Down</span>
                             <button type="button" aria-label="Scroll to next section" class="scroll-down-arrow size-12 flex items-center justify-center rounded-full bg-white text-black cursor-pointer" data-scroll-target="#nextSection">

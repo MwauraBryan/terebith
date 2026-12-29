@@ -28,6 +28,7 @@ $pageTitle = $tour === null ? 'Safari Not Found | Terebinth Safaris' : $tour['ti
 $pageDescription = $tour === null
     ? 'The safari package could not be found. Browse all Terebinth Safaris packages.'
     : $tour['cardSummary'];
+$detailImage = $tour === null ? null : tourDetailImageSources($tour);
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -80,7 +81,9 @@ $pageDescription = $tour === null
                         <div class="container">
                             <div class="grid grid-cols-12 gap-7.5 items-center">
                                 <div class="lg:col-span-6 col-span-12">
-                                    <img src="<?= tourEscape($tour['image']); ?>" alt="<?= tourEscape($tour['title']); ?>" class="w-full rounded-xxl object-cover">
+                                    <img src="<?= tourEscape($detailImage['src']); ?>" srcset="<?= tourEscape($detailImage['srcset']); ?>"
+                                         sizes="(min-width: 993px) 50vw, 100vw" width="<?= $detailImage['width']; ?>" height="<?= $detailImage['height']; ?>"
+                                         alt="<?= tourEscape($tour['title']); ?>" loading="eager" fetchpriority="high" decoding="async" class="w-full h-auto rounded-xxl object-cover">
                                 </div>
                                 <div class="lg:col-span-6 col-span-12">
                                     <p class="font-semibold uppercase mb-2"><?= tourEscape($tour['destination']); ?> &middot; <?= tourEscape($tour['duration']); ?></p>

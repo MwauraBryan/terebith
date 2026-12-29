@@ -12,7 +12,9 @@ require __DIR__ . '/includes/head.php';
             <div id="smooth-content">
                 <main class="page-content">
                     <!-- Hero Banner -->
-                    <section class="2xxl:min-h-140 lg:min-h-115 sm:min-h-95 min-h-80 flex items-center justify-center text-center relative bg-no-repeat bg-center bg-cover pt-20 before:absolute before:inset-0 before:bg-[#112218]/55" style="background-image:url(assets/images/Home_image.jpeg);">
+                    <section class="2xxl:min-h-140 lg:min-h-115 sm:min-h-95 min-h-80 flex items-center justify-center text-center relative pt-20 before:absolute before:inset-0 before:z-1 before:bg-[#112218]/55">
+                        <img src="assets/images/home-hero-960.jpg" srcset="assets/images/home-hero-640.jpg 640w, assets/images/home-hero-960.jpg 960w, assets/images/home-hero-1280.jpg 1280w, assets/images/Home_image.jpeg 1536w"
+                             sizes="100vw" width="1536" height="1024" alt="" loading="eager" fetchpriority="high" decoding="async" class="absolute inset-0 size-full object-cover">
                         <div class="container relative z-1 py-12 max-w-210 mx-auto">
                             <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-[#C8F31D] mb-3">Kenyan-Based Safari Operator</p>
                             <h1 class="2xxl:text-9xl xl:text-8xl sm:text-6xl text-4xl font-semibold text-white uppercase mb-4">About Terebinth Safaris</h1>
@@ -44,15 +46,15 @@ require __DIR__ . '/includes/head.php';
                                     <div class="grid grid-cols-12 gap-4">
                                         <div class="col-span-7">
                                             <div class="rounded-2xl overflow-hidden h-64 sm:h-80 shadow-1">
-                                                <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.40.jpeg" alt="Wildlife and safari landscapes in East Africa" class="size-full object-cover">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.40.jpeg', '(min-width: 992px) 35vw, 70vw'); ?> alt="Wildlife and safari landscapes in East Africa" loading="lazy" decoding="async" class="size-full object-cover">
                                             </div>
                                         </div>
                                         <div class="col-span-5 flex flex-col gap-4">
                                             <div class="rounded-2xl overflow-hidden h-30 sm:h-38 shadow-1">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg" alt="Aerial view at sunset en route to safari" class="size-full object-cover">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg', '(min-width: 992px) 35vw, 70vw'); ?> alt="Aerial view at sunset en route to safari" loading="lazy" decoding="async" class="size-full object-cover">
                                             </div>
                                             <div class="rounded-2xl overflow-hidden h-30 sm:h-38 shadow-1">
-                                                <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.43.jpeg" alt="East Africa safari wildlife" class="size-full object-cover">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.43.jpeg', '(min-width: 992px) 35vw, 70vw'); ?> alt="East Africa safari wildlife" loading="lazy" decoding="async" class="size-full object-cover">
                                             </div>
                                         </div>
                                     </div>
@@ -108,7 +110,7 @@ require __DIR__ . '/includes/head.php';
                             <div class="grid grid-cols-12 gap-8 lg:gap-12 items-center">
                                 <div class="lg:col-span-5 col-span-12">
                                     <div class="rounded-2xl overflow-hidden h-80 sm:h-115 shadow-1">
-                                        <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.56.jpeg" alt="4x4 safari expedition across the East African plains" class="size-full object-cover">
+                                        <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.56.jpeg', '(min-width: 992px) 35vw, 70vw'); ?> alt="4x4 safari expedition across the East African plains" loading="lazy" decoding="async" class="size-full object-cover">
                                     </div>
                                 </div>
                                 <div class="lg:col-span-7 col-span-12">

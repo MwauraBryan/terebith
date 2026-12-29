@@ -79,7 +79,7 @@ if ($selectedCategory === '' && count($filteredArticles) > 1) {
                         <?php if ($featuredArticle !== null): ?>
                             <article class="mb-10 rounded-2xl overflow-hidden bg-[#F4F2EC] border border-[#E6E0D4] grid grid-cols-12 items-stretch">
                                 <a href="blog-details.php?slug=<?= rawurlencode($featuredArticle['slug']); ?>" class="lg:col-span-6 col-span-12 block min-h-72 relative overflow-hidden" aria-label="Read <?= blogEscape($featuredArticle['title']); ?>">
-                                    <img src="<?= blogEscape($featuredArticle['image']); ?>" alt="<?= blogEscape($featuredArticle['imageAlt'] ?? $featuredArticle['title']); ?>" class="size-full object-cover">
+                                    <img <?= pagePhotoAttributes($featuredArticle['image'], '(min-width: 992px) 50vw, 100vw'); ?> alt="<?= blogEscape($featuredArticle['imageAlt'] ?? $featuredArticle['title']); ?>" class="size-full object-cover" decoding="async">
                                 </a>
                                 <div class="lg:col-span-6 col-span-12 p-6 sm:p-10 flex flex-col justify-center">
                                     <div class="flex flex-wrap items-center gap-3 mb-3">
@@ -102,7 +102,7 @@ if ($selectedCategory === '' && count($filteredArticles) > 1) {
                                 <article class="xl:col-span-4 md:col-span-6 col-span-12">
                                     <div class="p-3 h-full bg-[#F4F2EC] border border-[#E6E0D4] rounded-2xl flex flex-col">
                                         <a href="blog-details.php?slug=<?= rawurlencode($article['slug']); ?>" class="rounded-xl w-full h-60 relative overflow-hidden block" aria-label="Read <?= blogEscape($article['title']); ?>">
-                                            <img src="<?= blogEscape($article['image']); ?>" alt="<?= blogEscape($article['imageAlt'] ?? $article['title']); ?>" loading="lazy" decoding="async" class="size-full object-cover">
+                                            <img <?= pagePhotoAttributes($article['image'], '(min-width: 1200px) 33vw, (min-width: 768px) 50vw, 100vw'); ?> alt="<?= blogEscape($article['imageAlt'] ?? $article['title']); ?>" loading="lazy" decoding="async" class="size-full object-cover">
                                             <span class="absolute top-4 left-4 rounded-full text-xs font-medium px-3 py-1 bg-[#FAF8F4]/95 text-[#163020]"><?= blogEscape($article['category']); ?></span>
                                         </a>
                                         <div class="sm:p-5 p-3.5 flex flex-col grow">

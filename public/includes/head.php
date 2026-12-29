@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/seo.php';
+require_once __DIR__ . '/page-photo.php';
 
 $pageSeo = getPageSeo(basename($_SERVER['SCRIPT_NAME'] ?? ''));
 $canonicalUrl = $pageSeo['canonical'] === null ? null : SEO_SITE_URL . $pageSeo['canonical'];
@@ -75,6 +76,6 @@ $robotsDirective = $canonicalUrl === null ? 'noindex, follow' : 'index, follow';
     <?php if (in_array(basename($_SERVER['SCRIPT_NAME'] ?? ''), ['faqs-1.php', 'faqs-2.php'], true)): ?>
         <link rel="stylesheet" href="assets/css/safari-faq.css?v=2">
         <link rel="preload" href="assets/fonts/poppins/Poppins-Regular.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preload" href="assets/fonts/Oswald/static/Oswald-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+        <link rel="preload" href="assets/fonts/Oswald/static/Oswald-SemiBold.woff" as="font" type="font/woff" crossorigin>
     <?php endif; ?>
 </head>

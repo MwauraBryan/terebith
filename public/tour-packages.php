@@ -42,11 +42,16 @@ $tours = loadTourCatalog();
                             <p class="max-w-180 mx-auto">Explore wildlife, culture and island journeys across East Africa and beyond.</p>
                         </div>
                         <div class="grid grid-cols-12 gap-5">
-                            <?php foreach ($tours as $tour): ?>
+                            <?php foreach ($tours as $index => $tour): ?>
+                                <?php $cardImage = tourCardImageSources($tour); ?>
                                 <article class="xl:col-span-4 md:col-span-6 col-span-12">
                                     <div class="relative z-1 p-2.5 h-full duration-200 bg-[#F4F4F4] rounded-2xl flex flex-col group">
                                         <a href="trip-details.php?slug=<?= rawurlencode($tour['slug']); ?>" class="rounded-xxl w-full h-62.5 relative overflow-hidden" aria-label="View <?= tourEscape($tour['title']); ?>">
-                                            <img src="<?= tourEscape($tour['image']); ?>" alt="<?= tourEscape($tour['title']); ?>" class="size-full object-cover">
+                                            <img src="<?= tourEscape($cardImage['src']); ?>" srcset="<?= tourEscape($cardImage['srcset']); ?>"
+                                                 sizes="(min-width: 1200px) 33vw, (min-width: 768px) 50vw, 100vw"
+                                                 alt="<?= tourEscape($tour['title']); ?>" width="480" height="384"
+                                                 loading="<?= $index < 3 ? 'eager' : 'lazy'; ?>"<?= $index === 1 ? ' fetchpriority="high"' : ''; ?>
+                                                 decoding="async" class="size-full object-cover">
                                             <span class="absolute top-5 left-5 rounded-3xl text-xs font-medium px-2.5 py-1.5 bg-green text-secondary"><?= tourEscape($tour['destination']); ?></span>
                                         </a>
                                         <div class="sm:p-7 sm:pe-5 sm:pb-5 p-4 relative flex flex-col grow">

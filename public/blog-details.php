@@ -101,7 +101,7 @@ if ($article !== null) {
                                 <p class="text-sm text-[#5c6f60] mb-8">By <strong class="text-[#163020]"><?= blogEscape($article['author'] ?? 'Terebinth Safaris'); ?></strong></p>
 
                                 <div class="rounded-2xl overflow-hidden mb-10 max-h-130 bg-[#F4F2EC]">
-                                    <img src="<?= blogEscape($article['image']); ?>" alt="<?= blogEscape($article['imageAlt'] ?? $article['title']); ?>" class="w-full h-full object-cover">
+                                    <img <?= pagePhotoAttributes($article['image'], '(min-width: 1200px) 880px, 100vw'); ?> alt="<?= blogEscape($article['imageAlt'] ?? $article['title']); ?>" class="w-full h-auto object-cover" decoding="async">
                                 </div>
 
                                 <div class="space-y-10">
@@ -180,7 +180,7 @@ if ($article !== null) {
                                         <article class="xl:col-span-4 md:col-span-6 col-span-12">
                                             <div class="p-3 h-full bg-[#F4F2EC] border border-[#E6E0D4] rounded-2xl flex flex-col">
                                                 <a href="blog-details.php?slug=<?= rawurlencode($related['slug']); ?>" class="rounded-xl w-full h-52 relative overflow-hidden block" aria-label="Read <?= blogEscape($related['title']); ?>">
-                                                    <img src="<?= blogEscape($related['image']); ?>" alt="<?= blogEscape($related['imageAlt'] ?? $related['title']); ?>" loading="lazy" decoding="async" class="size-full object-cover">
+                                                    <img <?= pagePhotoAttributes($related['image'], '(min-width: 992px) 33vw, 100vw'); ?> alt="<?= blogEscape($related['imageAlt'] ?? $related['title']); ?>" loading="lazy" decoding="async" class="size-full object-cover">
                                                     <span class="absolute top-3 left-3 rounded-full text-xs font-medium px-3 py-1 bg-[#FAF8F4]/95 text-[#163020]"><?= blogEscape($related['category']); ?></span>
                                                 </a>
                                                 <div class="p-4 flex flex-col grow">

@@ -17,7 +17,7 @@ require __DIR__ . '/includes/head.php';
                         </header>
                         <div class="contact-columns">
                             <aside class="contact-information" aria-label="Contact information">
-                                <img class="contact-photo" data-contact-image src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.17.jpeg" alt="Elephants beneath an acacia tree at sunset">
+                                <img class="contact-photo" data-contact-image <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.17.jpeg', '(min-width: 992px) 50vw, 100vw'); ?> alt="Elephants beneath an acacia tree at sunset">
                                 <div class="contact-details">
                                     <h2>Contact details</h2>
                                     <div class="contact-detail">
