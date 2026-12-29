@@ -33,21 +33,24 @@ class PrepareHomeImages
 
     static void Main(string[] args)
     {
-        if (args.Length > 2 && (args[0] == "--cards" || args[0] == "--details" || args[0] == "--pages"))
+        if (args.Length > 2 && (args[0] == "--cards" || args[0] == "--details" || args[0] == "--pages" || args[0] == "--footer" || args[0] == "--logos" || args[0] == "--portraits"))
         {
             var cards = args[0] == "--cards";
             var pages = args[0] == "--pages";
-            var target = Path.Combine(args[1], pages ? "public/assets/images/page-photos" : cards ? "public/assets/images/tour-cards" : "public/assets/images/tour-details");
+            var footer = args[0] == "--footer";
+            var logos = args[0] == "--logos";
+            var portraits = args[0] == "--portraits";
+            var target = Path.Combine(args[1], logos ? "public/assets/images/logo" : pages || portraits ? "public/assets/images/page-photos" : cards || footer ? "public/assets/images/tour-cards" : "public/assets/images/tour-details");
             Directory.CreateDirectory(target);
             foreach (var source in args.Skip(2))
             {
                 using (var image = Image.FromFile(source))
                 {
-                    foreach (var width in pages ? new[] { 480, 800, 1200 } : cards ? new[] { 480, 640, 800 } : new[] { 960, 1440 })
+                    foreach (var width in logos || footer || portraits ? new[] { 160, 320 } : pages ? new[] { 480, 800, 1200 } : cards ? new[] { 480, 640, 800 } : new[] { 960, 1440 })
                     {
                         if (image.Width < width) continue;
-                        var name = Path.GetFileNameWithoutExtension(source) + "-" + width + ".jpg";
-                        Resize(source, Path.Combine(target, name), width, true);
+                        var name = Path.GetFileNameWithoutExtension(source) + "-" + width + (logos ? ".png" : ".jpg");
+                        Resize(source, Path.Combine(target, name), width, !logos);
                     }
                 }
             }

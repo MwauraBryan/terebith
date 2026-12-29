@@ -48,7 +48,7 @@ $tours = loadTourCatalog();
                                     <div class="relative z-1 p-2.5 h-full duration-200 bg-[#F4F4F4] rounded-2xl flex flex-col group">
                                         <a href="trip-details.php?slug=<?= rawurlencode($tour['slug']); ?>" class="rounded-xxl w-full h-62.5 relative overflow-hidden" aria-label="View <?= tourEscape($tour['title']); ?>">
                                             <img src="<?= tourEscape($cardImage['src']); ?>" srcset="<?= tourEscape($cardImage['srcset']); ?>"
-                                                 sizes="(min-width: 1200px) 33vw, (min-width: 768px) 50vw, 100vw"
+                                                 sizes="<?= $index >= 3 ? 'auto, ' : ''; ?>(min-width: 1400px) 415px, (min-width: 1200px) 350px, (min-width: 992px) 440px, (min-width: 768px) 340px, (min-width: 576px) 510px, calc(100vw - 30px)"
                                                  alt="<?= tourEscape($tour['title']); ?>" width="480" height="384"
                                                  loading="<?= $index < 3 ? 'eager' : 'lazy'; ?>"<?= $index === 1 ? ' fetchpriority="high"' : ''; ?>
                                                  decoding="async" class="size-full object-cover">

@@ -102,7 +102,7 @@ if ($selectedCategory === '' && count($filteredArticles) > 1) {
                                 <article class="xl:col-span-4 md:col-span-6 col-span-12">
                                     <div class="p-3 h-full bg-[#F4F2EC] border border-[#E6E0D4] rounded-2xl flex flex-col">
                                         <a href="blog-details.php?slug=<?= rawurlencode($article['slug']); ?>" class="rounded-xl w-full h-60 relative overflow-hidden block" aria-label="Read <?= blogEscape($article['title']); ?>">
-                                            <img <?= pagePhotoAttributes($article['image'], '(min-width: 1200px) 33vw, (min-width: 768px) 50vw, 100vw'); ?> alt="<?= blogEscape($article['imageAlt'] ?? $article['title']); ?>" loading="lazy" decoding="async" class="size-full object-cover">
+                                            <img <?= pagePhotoAttributes($article['image'], 'auto, (min-width: 1200px) 33vw, (min-width: 768px) 50vw, 100vw'); ?> alt="<?= blogEscape($article['imageAlt'] ?? $article['title']); ?>" loading="lazy" decoding="async" class="size-full object-cover">
                                             <span class="absolute top-4 left-4 rounded-full text-xs font-medium px-3 py-1 bg-[#FAF8F4]/95 text-[#163020]"><?= blogEscape($article['category']); ?></span>
                                         </a>
                                         <div class="sm:p-5 p-3.5 flex flex-col grow">

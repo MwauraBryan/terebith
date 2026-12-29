@@ -23,7 +23,24 @@ checkItinerary($sections[1]['label'] === 'Day 01', 'Original day numbering shoul
 checkItinerary($sections[1]['notes'] === array('Game drive', 'Meals: Lunch'), 'Notes should stay with their day.');
 checkItinerary(tourItinerarySections(array()) === array(), 'Empty itineraries should remain empty.');
 
+// Older exports may contain a dash decoded with the wrong character set.
+if (function_exists('iconv')) {
+    $dash = "\xE2\x80\x93";
+    $broken = $dash;
+    for ($pass = 0; $pass < 3; $pass++) {
+        $broken = iconv('Windows-1252', 'UTF-8', $broken);
+        checkItinerary(tourNormalizeText($broken) === $dash, 'Corrupted dashes should be restored.');
+        checkItinerary(tourListItemText($broken . ' Airport transfer') === 'Airport transfer', 'Duplicate bullets should be removed.');
+    }
+}
+checkItinerary(tourListItemText('-Accommodation') === 'Accommodation', 'Leading list dashes should be removed.');
+
 foreach (loadTourCatalog() as $tour) {
+    foreach (['included', 'excluded'] as $field) {
+        foreach ($tour[$field] ?? [] as $item) {
+            checkItinerary(!preg_match('/\A[\x{2013}\x{2014}\x{2022}*\-]/u', tourListItemText($item)), 'Duplicate list marker in ' . $tour['slug']);
+        }
+    }
     $items = array_values(array_filter($tour['itinerary'] ?? array(), function ($item) {
         return is_string($item) && trim($item) !== '';
     }));

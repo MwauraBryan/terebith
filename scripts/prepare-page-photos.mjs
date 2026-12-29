@@ -1,4 +1,4 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, copyFile } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import { join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -17,6 +17,12 @@ for (const page of ['about-us-1.php', 'contact-us-1.php']) {
 }
 const articles = JSON.parse(await readFile('content/articles.json', 'utf8'));
 for (const article of articles) urls.add(article.image);
+const portraits = ['portrait1.jpeg', 'portrait2.jpeg', 'portrait3.jpeg'];
+for (const name of ['restaurant.jpg', 'lodge.jpg', 'maasai_market.jpg', ...portraits]) {
+  urls.add('assets/images/' + name);
+}
+// The sightseeing original is already WebP despite its .jpg extension.
+await copyFile('public/assets/images/sights-to-see.jpg', 'public/assets/images/sights-to-see.webp');
 const paths = [...urls];
 const dimensions = JSON.parse(run('php', ['-r',
   '$paths=json_decode(stream_get_contents(STDIN),true); $out=[]; foreach($paths as $p){$s=getimagesize("public/".rawurldecode($p)); if(!$s) exit(1); $out[$p]=[$s[0],$s[1]];} echo json_encode($out);'
@@ -26,5 +32,6 @@ const executable = join(tmpdir(), 'terebinth-prepare-page-photos.exe');
 run(compiler, ['/nologo', '/reference:System.Drawing.dll', '/reference:System.Core.dll',
   '/out:' + executable, resolve('scripts/PrepareHomeImages.cs')]);
 run(executable, ['--pages', resolve('.'), ...paths.map(p => resolve('public', decodeURIComponent(p)))]);
+run(executable, ['--portraits', resolve('.'), ...portraits.map(p => resolve('public/assets/images', p))]);
 await writeFile('public/includes/data/page-photo-dimensions.json', JSON.stringify(dimensions, null, 2) + '\n');
 console.log('Prepared', paths.length, 'page photographs');

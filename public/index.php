@@ -93,7 +93,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                     <div class="relative max-2xl:flex max-2xl:flex-col max-2xl:gap-5">
                                         <div class="flex items-center justify-start wow fadeInDown" data-wow-delay="1s">
                                             <div class="-rotate-6 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg" alt="Sunset view from an airplane" class="size-full object-cover" loading="lazy" decoding="async">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg', 'auto, (min-width: 992px) 300px, 100vw'); ?> alt="Sunset view from an airplane" class="size-full object-cover" loading="lazy" decoding="async">
                                             </div>
                                         </div>
                                         <div class="flex items-center justify-end sm:-mt-10 wow fadeInRight" data-wow-delay="1s">
@@ -134,7 +134,13 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                 <div class="home-destination-grid">
                     <?php foreach ($destinations as $index => $destination): ?>
                     <a class="destination-card home-destination-card<?= $index === 0 ? ' active' : ''; ?>" data-img="<?= tourEscape($destination['image']); ?>" href="trip-details.php?slug=<?= rawurlencode($destination['slug']); ?>" aria-label="View safari itinerary for <?= tourEscape($destination['name']); ?>">
-                        <img src="<?= tourEscape($destination['image']); ?>" alt="" loading="lazy" decoding="async">
+                        <?php if ($index === 0): ?>
+                            <img <?= pagePhotoAttributes($destination['image'], 'auto, (min-width: 768px) 30vw, 100vw'); ?> alt="" loading="lazy" decoding="async">
+                        <?php else: ?>
+                            <?php $destinationImage = tourCardImageSources(['image' => $destination['image'], 'slug' => '']); ?>
+                            <img src="<?= tourEscape($destinationImage['src']); ?>" srcset="<?= tourEscape($destinationImage['srcset']); ?>"
+                                 sizes="auto, (min-width: 768px) 30vw, 100vw" width="640" height="426" alt="" loading="lazy" decoding="async">
+                        <?php endif; ?>
                         <div class="home-destination-caption">
                             <div><h3><?= tourEscape($destination['name']); ?></h3><span><?= tourEscape($destination['region']); ?></span></div>
                             <span class="home-destination-arrow" aria-hidden="true">→</span>
@@ -162,11 +168,12 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
             <div class="lg:w-[73%] w-full">
                 <div class="swiper tour-swiper">
                     <div class="swiper-wrapper">
-                        <?php foreach (array('maasai-mara-private-safari', 'maasai-mara-serengeti-migration', 'tanzania-photographic-safari', 'chimpanzee-gorilla-safari', 'zanzibar-island-escape', 'kenya-tanzania-budget-safari') as $slug): $tour = $homeTours[$slug]; ?>
+                        <?php foreach (array('maasai-mara-private-safari', 'maasai-mara-serengeti-migration', 'tanzania-photographic-safari', 'chimpanzee-gorilla-safari', 'zanzibar-island-escape', 'kenya-tanzania-budget-safari') as $slug): $tour = $homeTours[$slug]; $cardImage = tourCardImageSources($tour); ?>
                         <div class="swiper-slide">
                             <div class="relative tour-card">
                                 <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:z-1 before:bg-linear-to-b before:from-transparent before:to-black/80">
-                                    <img src="<?= tourEscape($tour['image']); ?>" alt="" loading="lazy" decoding="async" class="size-full object-cover">
+                                    <img src="<?= tourEscape($cardImage['src']); ?>" srcset="<?= tourEscape($cardImage['srcset']); ?>"
+                                         sizes="auto, (min-width: 992px) 30vw, 70vw" width="480" height="384" alt="" loading="lazy" decoding="async" class="size-full object-cover">
                                 </div>
                                 <div class="home-featured-caption">
                                     <h3><?= tourEscape($tour['title']); ?></h3>
@@ -192,10 +199,11 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
     <div class="container">
         <h2 class="2xxl:text-10xl lg:text-8xl md:text-5xxl sm:text-4xl text-3xxl uppercase lg:mb-7.5 headline">Popular Packages</h2>
         <div class="home-packages">
-            <?php foreach (array('maasai-mara-serengeti-safari', 'maasai-mara-lake-naivasha', 'tanzania-photographic-safari', 'zanzibar-island-escape') as $slug): $tour = $homeTours[$slug]; ?>
+            <?php foreach (array('maasai-mara-serengeti-safari', 'maasai-mara-lake-naivasha', 'tanzania-photographic-safari', 'zanzibar-island-escape') as $slug): $tour = $homeTours[$slug]; $cardImage = tourCardImageSources($tour); ?>
             <article class="home-package">
                 <a href="trip-details.php?slug=<?= rawurlencode($slug); ?>" class="home-package-image" aria-label="View <?= tourEscape($tour['title']); ?>">
-                    <img src="<?= tourEscape($tour['image']); ?>" alt="" loading="lazy" decoding="async">
+                    <img src="<?= tourEscape($cardImage['src']); ?>" srcset="<?= tourEscape($cardImage['srcset']); ?>"
+                         sizes="auto, (min-width: 768px) 20vw, 40vw" width="480" height="384" alt="" loading="lazy" decoding="async">
                 </a>
                 <div class="home-package-body">
                     <p class="home-package-meta"><?= tourEscape($tour['destination']); ?> · <?= tourEscape($tour['duration']); ?></p>
@@ -226,7 +234,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/restaurant.jpg" alt="Local dining and restaurants" class="size-full object-cover" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/restaurant.jpg', 'auto, (min-width: 992px) 300px, 100vw'); ?> alt="Local dining and restaurants" class="size-full object-cover" loading="lazy" decoding="async">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Restaurants</h3>
@@ -237,7 +245,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/sights-to-see.jpg" alt="Sightseeing and iconic landmarks" class="size-full object-cover" loading="lazy" decoding="async">
+                            <img src="assets/images/sights-to-see.webp" width="1920" height="1278" alt="Sightseeing and iconic landmarks" class="size-full object-cover" loading="lazy" decoding="async">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Sightseeing</h3>
@@ -250,7 +258,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/lodge.jpg" alt="Safari lodges and places to stay" class="size-full object-cover" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/lodge.jpg', 'auto, (min-width: 992px) 300px, 100vw'); ?> alt="Safari lodges and places to stay" class="size-full object-cover" loading="lazy" decoding="async">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Where to Stay</h3>
@@ -261,7 +269,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/maasai_market.jpg" alt="Local shops and boutiques" class="size-full object-cover" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/maasai_market.jpg', 'auto, (min-width: 992px) 300px, 100vw'); ?> alt="Local shops and boutiques" class="size-full object-cover" loading="lazy" decoding="async">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Shops & Boutiques</h3>
@@ -286,7 +294,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait1.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
+                                <img <?= pagePhotoAttributes('assets/images/portrait1.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -305,7 +313,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait2.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
+                                <img <?= pagePhotoAttributes('assets/images/portrait2.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -324,7 +332,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait3.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
+                                <img <?= pagePhotoAttributes('assets/images/portrait3.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -343,7 +351,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait1.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
+                                <img <?= pagePhotoAttributes('assets/images/portrait1.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -362,7 +370,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait2.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
+                                <img <?= pagePhotoAttributes('assets/images/portrait2.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -381,7 +389,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait3.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
+                                <img <?= pagePhotoAttributes('assets/images/portrait3.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -403,32 +411,32 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait1.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/portrait1.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait2.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/portrait2.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait3.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/portrait3.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait1.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/portrait1.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait2.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/portrait2.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait3.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
+                            <img <?= pagePhotoAttributes('assets/images/portrait3.jpeg', 'auto, (min-width: 768px) 315px, (min-width: 576px) 240px, 160px'); ?> class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
@@ -454,7 +462,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
           <div class="lg:w-2/3 w-full">
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.33.jpeg" alt="Lion resting in the East African savanna" class="size-full object-cover" loading="lazy" decoding="async">
+                    <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.33.jpeg', 'auto, (min-width: 992px) 300px, 100vw'); ?> alt="Lion resting in the East African savanna" class="size-full object-cover" loading="lazy" decoding="async">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
@@ -463,7 +471,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
+                          <img src="assets/images/logo/logo3-160.png" srcset="assets/images/logo/logo3-160.png 160w, assets/images/logo/logo3-240.png 240w" sizes="40px" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
                           <ul class="flex items-center gap-2.5">
                             <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>
@@ -480,7 +488,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
             </div>
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.12.05.jpeg" alt="Elephant herd walking across the East African savanna" class="size-full object-cover" loading="lazy" decoding="async">
+                    <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.12.05.jpeg', 'auto, (min-width: 992px) 300px, 100vw'); ?> alt="Elephant herd walking across the East African savanna" class="size-full object-cover" loading="lazy" decoding="async">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
@@ -489,7 +497,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
+                          <img src="assets/images/logo/logo3-160.png" srcset="assets/images/logo/logo3-160.png 160w, assets/images/logo/logo3-240.png 240w" sizes="40px" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
                           <ul class="flex items-center gap-2.5">
                             <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>
@@ -506,7 +514,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
             </div>
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16.jpeg" alt="Wildebeest crossing a river on the Maasai Mara and Serengeti plains" class="size-full object-cover" loading="lazy" decoding="async">
+                    <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16.jpeg', 'auto, (min-width: 992px) 300px, 100vw'); ?> alt="Wildebeest crossing a river on the Maasai Mara and Serengeti plains" class="size-full object-cover" loading="lazy" decoding="async">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
@@ -515,7 +523,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
+                          <img src="assets/images/logo/logo3-160.png" srcset="assets/images/logo/logo3-160.png 160w, assets/images/logo/logo3-240.png 240w" sizes="40px" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
                           <ul class="flex items-center gap-2.5">
                             <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>

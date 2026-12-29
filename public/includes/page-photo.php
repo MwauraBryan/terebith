@@ -16,7 +16,8 @@ function pagePhotoAttributes(string $image, string $sizes): string
     $sources = [];
     $src = $image;
     $lastWidth = 0;
-    foreach ([480, 800, 1200] as $candidate) {
+    $candidates = str_starts_with($name, 'portrait') ? [160, 320, 480] : [480, 800, 1200];
+    foreach ($candidates as $candidate) {
         if ($candidate > $width) continue;
         $url = 'assets/images/page-photos/' . $name . '-' . $candidate . '.jpg';
         $sources[] = $url . ' ' . $candidate . 'w';

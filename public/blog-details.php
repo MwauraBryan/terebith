@@ -180,7 +180,7 @@ if ($article !== null) {
                                         <article class="xl:col-span-4 md:col-span-6 col-span-12">
                                             <div class="p-3 h-full bg-[#F4F2EC] border border-[#E6E0D4] rounded-2xl flex flex-col">
                                                 <a href="blog-details.php?slug=<?= rawurlencode($related['slug']); ?>" class="rounded-xl w-full h-52 relative overflow-hidden block" aria-label="Read <?= blogEscape($related['title']); ?>">
-                                                    <img <?= pagePhotoAttributes($related['image'], '(min-width: 992px) 33vw, 100vw'); ?> alt="<?= blogEscape($related['imageAlt'] ?? $related['title']); ?>" loading="lazy" decoding="async" class="size-full object-cover">
+                                                    <img <?= pagePhotoAttributes($related['image'], 'auto, (min-width: 992px) 33vw, 100vw'); ?> alt="<?= blogEscape($related['imageAlt'] ?? $related['title']); ?>" loading="lazy" decoding="async" class="size-full object-cover">
                                                     <span class="absolute top-3 left-3 rounded-full text-xs font-medium px-3 py-1 bg-[#FAF8F4]/95 text-[#163020]"><?= blogEscape($related['category']); ?></span>
                                                 </a>
                                                 <div class="p-4 flex flex-col grow">

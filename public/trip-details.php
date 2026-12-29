@@ -82,7 +82,7 @@ $detailImage = $tour === null ? null : tourDetailImageSources($tour);
                             <div class="grid grid-cols-12 gap-7.5 items-center">
                                 <div class="lg:col-span-6 col-span-12">
                                     <img src="<?= tourEscape($detailImage['src']); ?>" srcset="<?= tourEscape($detailImage['srcset']); ?>"
-                                         sizes="(min-width: 993px) 50vw, 100vw" width="<?= $detailImage['width']; ?>" height="<?= $detailImage['height']; ?>"
+                                         sizes="(min-width: 1400px) 700px, (min-width: 1200px) 555px, (min-width: 993px) 465px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)" width="<?= $detailImage['width']; ?>" height="<?= $detailImage['height']; ?>"
                                          alt="<?= tourEscape($tour['title']); ?>" loading="eager" fetchpriority="high" decoding="async" class="w-full h-auto rounded-xxl object-cover">
                                 </div>
                                 <div class="lg:col-span-6 col-span-12">
@@ -172,7 +172,7 @@ $detailImage = $tour === null ? null : tourDetailImageSources($tour);
                                         <h2 class="xl:text-4xl md:text-3xl text-2xl font-semibold mb-5">Included</h2>
                                         <ul class="list-disc ps-6 space-y-2">
                                             <?php foreach ($tour['included'] as $item): ?>
-                                                <li><?= tourEscape($item); ?></li>
+                                                <li><?= tourEscape(tourListItemText($item)); ?></li>
                                             <?php endforeach; ?>
                                         </ul>
                                     </div>
@@ -182,7 +182,7 @@ $detailImage = $tour === null ? null : tourDetailImageSources($tour);
                                         <h2 class="xl:text-4xl md:text-3xl text-2xl font-semibold mb-5">Not Included</h2>
                                         <ul class="list-disc ps-6 space-y-2">
                                             <?php foreach ($tour['excluded'] as $item): ?>
-                                                <li><?= tourEscape($item); ?></li>
+                                                <li><?= tourEscape(tourListItemText($item)); ?></li>
                                             <?php endforeach; ?>
                                         </ul>
                                     </div>

@@ -1,5 +1,7 @@
 <?php
 
+require_once __DIR__ . '/tour-text.php';
+
 function loadTourCatalog()
 {
     $candidates = array(
@@ -71,7 +73,7 @@ function loadTourCatalog()
 
 function tourEscape($value)
 {
-    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+    return htmlspecialchars(tourNormalizeText($value), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
 function tourCardImageSources(array $tour): array

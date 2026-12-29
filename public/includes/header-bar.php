@@ -16,10 +16,10 @@ $togglerBarClass = $isOverlayHeader
 			<div class="flex items-center shrink-0 xl:w-40 w-33 h-11.5 sm:h-12 logo-dark overflow-hidden transition-all duration-300">
 				<a aria-label="Terebinth Safaris home" href="index.php" class="block w-full h-full">
 					<?php if ($isOverlayHeader): ?>
-						<img src="assets/images/logo/logo3-white-240.png" srcset="assets/images/logo/logo3-white-240.png 240w, assets/images/logo/logo3-white.png 480w" sizes="(min-width: 1200px) 160px, 132px" alt="Terebinth Safaris" width="480" height="206" class="h-full w-full object-contain [.sticky-header-wrapper.is-fixed_&]:hidden">
-						<img src="assets/images/logo/logo3-240.png" srcset="assets/images/logo/logo3-240.png 240w, assets/images/logo/logo3.png 480w" sizes="(min-width: 1200px) 160px, 132px" alt="Terebinth Safaris" width="480" height="206" class="h-full w-full object-contain hidden [.sticky-header-wrapper.is-fixed_&]:block">
+						<img src="assets/images/logo/logo3-white-160.png" srcset="assets/images/logo/logo3-white-160.png 160w, assets/images/logo/logo3-white-240.png 240w, assets/images/logo/logo3-white-320.png 320w, assets/images/logo/logo3-white.png 480w" sizes="(min-width: 1200px) 160px, 132px" alt="Terebinth Safaris" width="480" height="206" class="h-full w-full object-contain [.sticky-header-wrapper.is-fixed_&]:hidden">
+						<img src="assets/images/logo/logo3-160.png" srcset="assets/images/logo/logo3-160.png 160w, assets/images/logo/logo3-240.png 240w, assets/images/logo/logo3-320.png 320w, assets/images/logo/logo3.png 480w" sizes="(min-width: 1200px) 160px, 132px" alt="Terebinth Safaris" width="480" height="206" class="h-full w-full object-contain hidden [.sticky-header-wrapper.is-fixed_&]:block">
 					<?php else: ?>
-						<img src="assets/images/logo/logo3-240.png" srcset="assets/images/logo/logo3-240.png 240w, assets/images/logo/logo3.png 480w" sizes="(min-width: 1200px) 160px, 132px" alt="Terebinth Safaris" width="480" height="206" class="h-full w-full object-contain">
+						<img src="assets/images/logo/logo3-160.png" srcset="assets/images/logo/logo3-160.png 160w, assets/images/logo/logo3-240.png 240w, assets/images/logo/logo3-320.png 320w, assets/images/logo/logo3.png 480w" sizes="(min-width: 1200px) 160px, 132px" alt="Terebinth Safaris" width="480" height="206" class="h-full w-full object-contain">
 					<?php endif; ?>
 				</a>
 			</div>
@@ -39,7 +39,7 @@ $togglerBarClass = $isOverlayHeader
 				<div class="w-full lg:w-auto">
 					<div class="flex items-center justify-between py-5 mb-2 border-b border-[#E6E0D4] lg:hidden">
 						<a aria-label="Terebinth Safaris home" href="index.php" class="block w-32 h-11">
-							<img src="assets/images/logo/logo3-240.png" srcset="assets/images/logo/logo3-240.png 240w, assets/images/logo/logo3.png 480w" sizes="128px" alt="Terebinth Safaris" width="480" height="206" loading="lazy" class="h-full w-full object-contain">
+							<img src="assets/images/logo/logo3-160.png" srcset="assets/images/logo/logo3-160.png 160w, assets/images/logo/logo3-240.png 240w, assets/images/logo/logo3-320.png 320w, assets/images/logo/logo3.png 480w" sizes="128px" alt="Terebinth Safaris" width="480" height="206" loading="lazy" class="h-full w-full object-contain">
 						</a>
 						<button type="button" aria-label="Close menu" class="menu-close size-9 flex items-center justify-center rounded-md text-[#163020] hover:bg-[#163020]/10 cursor-pointer">
 							<i class="fa-solid fa-xmark text-lg" aria-hidden="true"></i>

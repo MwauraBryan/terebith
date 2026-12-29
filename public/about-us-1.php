@@ -46,15 +46,15 @@ require __DIR__ . '/includes/head.php';
                                     <div class="grid grid-cols-12 gap-4">
                                         <div class="col-span-7">
                                             <div class="rounded-2xl overflow-hidden h-64 sm:h-80 shadow-1">
-                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.40.jpeg', '(min-width: 992px) 35vw, 70vw'); ?> alt="Wildlife and safari landscapes in East Africa" loading="lazy" decoding="async" class="size-full object-cover">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.40.jpeg', 'auto, (min-width: 992px) 35vw, 70vw'); ?> alt="Wildlife and safari landscapes in East Africa" loading="lazy" decoding="async" class="size-full object-cover">
                                             </div>
                                         </div>
                                         <div class="col-span-5 flex flex-col gap-4">
                                             <div class="rounded-2xl overflow-hidden h-30 sm:h-38 shadow-1">
-                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg', '(min-width: 992px) 35vw, 70vw'); ?> alt="Aerial view at sunset en route to safari" loading="lazy" decoding="async" class="size-full object-cover">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg', 'auto, (min-width: 992px) 35vw, 70vw'); ?> alt="Aerial view at sunset en route to safari" loading="lazy" decoding="async" class="size-full object-cover">
                                             </div>
                                             <div class="rounded-2xl overflow-hidden h-30 sm:h-38 shadow-1">
-                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.43.jpeg', '(min-width: 992px) 35vw, 70vw'); ?> alt="East Africa safari wildlife" loading="lazy" decoding="async" class="size-full object-cover">
+                                                <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.43.jpeg', 'auto, (min-width: 992px) 35vw, 70vw'); ?> alt="East Africa safari wildlife" loading="lazy" decoding="async" class="size-full object-cover">
                                             </div>
                                         </div>
                                     </div>
@@ -110,7 +110,7 @@ require __DIR__ . '/includes/head.php';
                             <div class="grid grid-cols-12 gap-8 lg:gap-12 items-center">
                                 <div class="lg:col-span-5 col-span-12">
                                     <div class="rounded-2xl overflow-hidden h-80 sm:h-115 shadow-1">
-                                        <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.56.jpeg', '(min-width: 992px) 35vw, 70vw'); ?> alt="4x4 safari expedition across the East African plains" loading="lazy" decoding="async" class="size-full object-cover">
+                                        <img <?= pagePhotoAttributes('assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.56.jpeg', 'auto, (min-width: 992px) 35vw, 70vw'); ?> alt="4x4 safari expedition across the East African plains" loading="lazy" decoding="async" class="size-full object-cover">
                                     </div>
                                 </div>
                                 <div class="lg:col-span-7 col-span-12">
