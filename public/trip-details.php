@@ -1,5 +1,6 @@
 <?php
 require __DIR__ . '/includes/tour-catalog.php';
+require_once __DIR__ . '/includes/itinerary.php';
 require_once __DIR__ . '/includes/seo.php';
 
 $slug = isset($_GET['slug']) && is_string($_GET['slug']) ? $_GET['slug'] : '';
@@ -57,6 +58,7 @@ $pageDescription = $tour === null
     <meta name="twitter:image" content="<?= SEO_DEFAULT_IMAGE; ?>">
     <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/itinerary.css">
 </head>
 <body>
 <div class="page-wraper">
@@ -111,12 +113,41 @@ $pageDescription = $tour === null
                     <?php endif; ?>
 
                     <?php if (!empty($tour['itinerary'])): ?>
-                        <section class="py-10 bg-[#F4F4F4]">
+                        <section class="safari-itinerary py-10" aria-labelledby="itinerary-heading">
                             <div class="container">
-                                <h2 class="xl:text-5xl md:text-4xl text-3xl font-semibold mb-7.5">Itinerary</h2>
-                                <div class="space-y-5">
-                                    <?php foreach ($tour['itinerary'] as $item): ?>
-                                        <p class="mb-0"><?= tourEscape($item); ?></p>
+                                <header class="itinerary-header">
+                                    <p class="itinerary-eyebrow">Your safari</p>
+                                    <h2 id="itinerary-heading" class="xl:text-5xl md:text-4xl text-3xl font-semibold">Day-by-day itinerary</h2>
+                                    <p>Explore the journey. Select a day to see its details.</p>
+                                </header>
+                                <div class="itinerary-timeline">
+                                    <?php foreach (tourItinerarySections($tour['itinerary']) as $index => $section): ?>
+                                        <div class="itinerary-step">
+                                            <span class="itinerary-marker" aria-hidden="true"></span>
+                                            <?php if (empty($section['notes'])): ?>
+                                                <div class="itinerary-card itinerary-static">
+                                                    <span class="itinerary-label"><?= tourEscape($section['label']); ?></span>
+                                                    <h3><?= tourEscape($section['title'] ?: $section['label']); ?></h3>
+                                                </div>
+                                            <?php else: ?>
+                                                <details class="itinerary-card" <?= $index === 0 ? 'open' : ''; ?>>
+                                                    <summary>
+                                                        <span class="itinerary-heading">
+                                                            <?php if ($section['label'] !== ''): ?>
+                                                                <span class="itinerary-label"><?= tourEscape($section['label']); ?></span>
+                                                            <?php endif; ?>
+                                                            <span class="itinerary-title"><?= tourEscape($section['title'] ?: $section['label']); ?></span>
+                                                        </span>
+                                                        <span class="itinerary-toggle" aria-hidden="true"></span>
+                                                    </summary>
+                                                    <div class="itinerary-notes">
+                                                        <?php foreach ($section['notes'] as $note): ?>
+                                                            <p><?= tourEscape($note); ?></p>
+                                                        <?php endforeach; ?>
+                                                    </div>
+                                                </details>
+                                            <?php endif; ?>
+                                        </div>
                                     <?php endforeach; ?>
                                 </div>
                             </div>
