@@ -50,8 +50,8 @@ $robotsDirective = $canonicalUrl === null ? 'noindex, follow' : 'index, follow';
         <link rel="stylesheet" href="assets/css/contact-layout.css?v=1">
     <?php endif; ?>
     <?php if (in_array(basename($_SERVER['SCRIPT_NAME'] ?? ''), ['faqs-1.php', 'faqs-2.php'], true)): ?>
-        <link rel="stylesheet" href="assets/css/safari-faq.css?v=1">
+        <link rel="stylesheet" href="assets/css/safari-faq.css?v=2">
+        <link rel="preload" href="assets/fonts/poppins/Poppins-Regular.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="assets/fonts/Oswald/static/Oswald-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
     <?php endif; ?>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>

@@ -64,6 +64,7 @@ function faqEscape($text)
 ?>
 <div class="safari-faq" data-faq>
     <section class="faq-hero">
+        <img class="faq-hero-image" src="assets/images/savanah.jpg" alt="" width="683" height="449" loading="eager" fetchpriority="high" decoding="async">
         <div class="container faq-hero-inner">
             <p class="faq-kicker">Terebinth Safaris</p>
             <h1>Safari Travel FAQs</h1>
@@ -72,13 +73,14 @@ function faqEscape($text)
     </section>
 
     <div class="container faq-main">
-        <div class="faq-search" data-faq-search-wrap hidden>
+        <div class="faq-search" data-faq-search-wrap>
             <label for="faq-search">Search questions</label>
             <div class="faq-search-field">
                 <input id="faq-search" type="search" placeholder="Try “pricing” or “airport transfers”" data-faq-search>
                 <button type="button" data-faq-clear hidden>Clear</button>
             </div>
         </div>
+        <noscript><style>.safari-faq .faq-search { display: none; }</style></noscript>
 
         <nav class="faq-categories" aria-label="FAQ categories">
             <a href="#faq-topics" data-faq-category="all">All topics</a>
@@ -118,4 +120,4 @@ function faqEscape($text)
         </section>
     </div>
 </div>
-<script src="assets/js/safari-faq.js?v=1" defer></script>
+<script src="assets/js/safari-faq.js?v=2" defer></script>

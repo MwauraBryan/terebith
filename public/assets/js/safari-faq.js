@@ -46,6 +46,5 @@
     update();
     input.focus();
   });
-  root.querySelector('[data-faq-search-wrap]').hidden = false;
   update();
 })();
