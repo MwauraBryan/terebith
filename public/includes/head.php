@@ -43,6 +43,9 @@ $robotsDirective = $canonicalUrl === null ? 'noindex, follow' : 'index, follow';
     <link rel="preload" href="assets/icons/feather/css/iconfont.css" onload="this.rel='stylesheet'" as="style">
     <link rel="preload" href="assets/vendor/swiper/swiper-bundle.min.css" onload="this.rel='stylesheet'" as="style">
     <link rel="stylesheet" href="assets/css/style.css">
+    <?php if (in_array(basename($_SERVER['SCRIPT_NAME'] ?? ''), ['faqs-1.php', 'faqs-2.php'], true)): ?>
+        <link rel="stylesheet" href="assets/css/safari-faq.css?v=1">
+    <?php endif; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
