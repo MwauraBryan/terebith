@@ -33,6 +33,29 @@ $robotsDirective = $canonicalUrl === null ? 'noindex, follow' : 'index, follow';
     <meta name="twitter:title" content="<?= $escapedTitle; ?>">
     <meta name="twitter:description" content="<?= $escapedDescription; ?>">
     <meta name="twitter:image" content="<?= SEO_DEFAULT_IMAGE; ?>">
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'index.php'): ?>
+        <script type="application/ld+json">
+        <?= json_encode([
+            '@context' => 'https://schema.org',
+            '@graph' => [
+                [
+                    '@type' => 'Organization',
+                    '@id' => SEO_SITE_URL . '/#organization',
+                    'name' => 'Terebinth Safaris',
+                    'url' => SEO_SITE_URL . '/',
+                    'logo' => SEO_SITE_URL . '/assets/images/logo/logo3.png',
+                ],
+                [
+                    '@type' => 'WebSite',
+                    '@id' => SEO_SITE_URL . '/#website',
+                    'url' => SEO_SITE_URL . '/',
+                    'name' => 'Terebinth Safaris',
+                    'publisher' => ['@id' => SEO_SITE_URL . '/#organization'],
+                ],
+            ],
+        ], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP); ?>
+        </script>
+    <?php endif; ?>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
     <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'post-catalogue.php'): ?>

@@ -11,9 +11,9 @@ require __DIR__ . '/includes/header.php';
                                 <div class="row items-end h-full">
                                     <div class="md:w-2/3 w-full">
                                         <div class="home-hero-content relative z-1 xl:p-20 lg:p-15 md:py-12.5 py-6 md:px-5 px-5 sm:pe-20">
-                                            <h1 class="3xl:text-15xl 2xxl:text-12xl xl:text-10xl md:text-8xl sm:text-6xl text-4xxl font-bold mb-2.5 text-white leading-none! uppercase wow fadeInUp" data-wow-delay="0.2s" data-wow duration="0.8s">Safari Dreams Wild Realities</h1>
+                                            <h1 class="3xl:text-15xl 2xxl:text-12xl xl:text-10xl md:text-8xl sm:text-6xl text-4xxl font-bold mb-2.5 text-white leading-none! uppercase wow fadeInUp" data-wow-delay="0.2s" data-wow duration="0.8s">Kenya &amp; East Africa Safaris</h1>
                                             <div class="home-hero-actions">
-                                                <p>Explore tailor-made safaris across East Africa with local guides.</p>
+                                                <p>Safari Dreams, Wild Realities. Explore tailor-made journeys with local guides.</p>
                                                 <div class="home-hero-buttons">
                                                     <a href="tour-packages.php" class="btn btn-primary btn-hover"><span>Explore Safaris</span></a>
                                                     <a href="contact-us-1.php" class="home-hero-outline"><span>Plan Your Safari</span></a>
