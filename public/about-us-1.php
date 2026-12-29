@@ -12,7 +12,7 @@ require __DIR__ . '/includes/head.php';
             <div id="smooth-content">
                 <main class="page-content">
                     <!-- Hero Banner -->
-                    <section class="2xxl:min-h-140 lg:min-h-115 sm:min-h-95 min-h-80 flex items-center justify-center text-center relative bg-no-repeat bg-center bg-cover pt-20 before:absolute before:inset-0 before:bg-[#112218]/55" style="background-image:url(assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.27.jpeg);">
+                    <section class="2xxl:min-h-140 lg:min-h-115 sm:min-h-95 min-h-80 flex items-center justify-center text-center relative bg-no-repeat bg-center bg-cover pt-20 before:absolute before:inset-0 before:bg-[#112218]/55" style="background-image:url(assets/images/Home_image.jpeg);">
                         <div class="container relative z-1 py-12 max-w-210 mx-auto">
                             <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-[#C8F31D] mb-3">Kenyan-Based Safari Operator</p>
                             <h1 class="2xxl:text-9xl xl:text-8xl sm:text-6xl text-4xl font-semibold text-white uppercase mb-4">About Terebinth Safaris</h1>

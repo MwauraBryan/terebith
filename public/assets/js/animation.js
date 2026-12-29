@@ -179,7 +179,7 @@ const plexifyGsap = function () {
       if (!section) return;
 
       const layers = section.querySelectorAll(".destination-bg");
-      const cards = document.querySelectorAll(".destination-card");
+      const cards = section.querySelectorAll(".destination-card");
 
       if (layers.length !== 2 || !cards.length) return;
 
@@ -199,8 +199,7 @@ const plexifyGsap = function () {
       layers[0].classList.add("is-active");
       activeCard.classList.add("active");
 
-      cards.forEach((card) => {
-        card.addEventListener("mouseenter", () => {
+      const activateCard = (card) => {
           if (card === activeCard) return;
 
           const img = getCardImage(card);
@@ -217,7 +216,11 @@ const plexifyGsap = function () {
           layers[activeLayer].classList.remove("is-active");
 
           activeLayer = nextLayer;
-        });
+      };
+
+      cards.forEach((card) => {
+        card.addEventListener("mouseenter", () => activateCard(card));
+        card.addEventListener("focusin", () => activateCard(card));
       });
     } catch (err) {
       console.error("initDestinationHover error:", err);

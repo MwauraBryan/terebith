@@ -6,7 +6,11 @@ const plexifyCarousel = function () {
       slidesPerView: 1,
       spaceBetween: 30,
       loop: true,
-      autoplay: {
+      navigation: document.querySelector(".home-carousel-next") ? {
+        nextEl: ".home-carousel-next",
+        prevEl: ".home-carousel-prev",
+      } : undefined,
+      autoplay: document.querySelector(".home-carousel-next") ? false : {
         delay: 3000,
       },
       breakpoints: {

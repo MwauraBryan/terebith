@@ -1,49 +1,25 @@
 <?php
+require_once __DIR__ . '/includes/tour-catalog.php';
+$homeTours = array_column(loadTourCatalog(), null, 'slug');
 require __DIR__ . '/includes/head.php';
 require __DIR__ . '/includes/header.php';
 ?>
 <main class="page-content">
-                    <div class="relative z-1 overflow-hidden 2xxl:h-250 xl:h-230 lg:h-162.5 sm:h-150 h-130 after:absolute after:inset-0 md:after:bg-gradient-to-b after:bg-gradient-to-t after:from-black/70 after:to-transparent">
+                    <div class="home-hero relative z-1 overflow-hidden 2xxl:h-250 xl:h-230 lg:h-162.5 sm:h-150 h-130 after:absolute after:inset-0 md:after:bg-gradient-to-b after:bg-gradient-to-t after:from-black/70 after:to-transparent">
                         <div class="relative z-1 h-full">
                             <div class="h-full xl:pt-0 lg:pt-7.5 sm:pt-37.75 pt-40">
                                 <div class="row items-end h-full">
                                     <div class="md:w-2/3 w-full">
-                                        <div class="relative z-1 xl:p-20 lg:p-15 md:py-12.5 py-6 md:px-5 px-5 sm:pe-20">
-                                            <div class="mb-5 wow fadeInUp" data-wow-delay="0.8s" data-wow-duration="0.8s">
-                                                <button data-type="youtube" type="button" data-src="https://www.youtube.com/embed/o8OgzQdA70c" class="flex items-center gap-3.5 cursor-pointer relative z-1">
-                                                    <span class="size-12 flex items-center justify-center rounded-full bg-primary text-black">
-                                                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                        <g clip-path="url(#clip0_2517_6279)">
-                                                        <path d="M2.55267 0.264591C1.4708 -0.355984 0.593689 0.152398 0.593689 1.39919V10.5999C0.593689 11.848 1.4708 12.3557 2.55267 11.7357L10.5946 7.12372C11.6768 6.50293 11.6768 5.49715 10.5946 4.8765L2.55267 0.264591Z" fill="black"/>
-                                                        </g>
-                                                        <defs>
-                                                        <clipPath id="clip0_2517_6279">
-                                                        <rect width="12" height="12" fill="white"/>
-                                                        </clipPath>
-                                                        </defs>
-                                                        </svg>
-                                                    </span>
-                                                    <span class="text-white">Play Video</span>
-                                                </button>
-                                            </div>
+                                        <div class="home-hero-content relative z-1 xl:p-20 lg:p-15 md:py-12.5 py-6 md:px-5 px-5 sm:pe-20">
                                             <h1 class="3xl:text-15xl 2xxl:text-12xl xl:text-10xl md:text-8xl sm:text-6xl text-4xxl font-bold mb-2.5 text-white leading-none! uppercase wow fadeInUp" data-wow-delay="0.2s" data-wow duration="0.8s">Safari Dreams Wild Realities</h1>
+                                            <div class="home-hero-actions">
+                                                <p>Explore tailor-made safaris across East Africa with local guides.</p>
+                                                <div class="home-hero-buttons">
+                                                    <a href="tour-packages.php" class="btn btn-primary btn-hover"><span>Explore Safaris</span></a>
+                                                    <a href="contact-us-1.php" class="home-hero-outline"><span>Plan Your Safari</span></a>
+                                                </div>
+                                            </div>
                                         </div>
-                                        <div class="clipped"></div>
-                                        <svg width="0" height="0" aria-hidden="true" focusable="false">
-                                            <defs>
-                                                <clipPath id="svgTextPath" clipPathUnits="userSpaceOnUse">
-                                                <text
-                                                    class="text-[23vw]"
-                                                    x="0"
-                                                    y="320"
-                                                    font-family="Roboto Condensed, sans-serif"
-                                                    font-weight="900"
-                                                >
-                                                    EXPLORE
-                                                </text>
-                                                </clipPath>
-                                            </defs>
-                                        </svg>
                                     </div>
                                 </div>
                             </div>
@@ -114,17 +90,17 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                                     <div class="relative max-2xl:flex max-2xl:flex-col max-2xl:gap-5">
                                         <div class="flex items-center justify-start wow fadeInDown" data-wow-delay="1s">
                                             <div class="-rotate-6 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg" alt="Sunset view from an airplane" class="size-full object-cover">
+                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(3).jpeg" alt="Sunset view from an airplane" class="size-full object-cover" loading="lazy" decoding="async">
                                             </div>
                                         </div>
                                         <div class="flex items-center justify-end sm:-mt-10 wow fadeInRight" data-wow-delay="1s">
                                             <div class="rotate-2 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.15.jpeg" alt="Drummers performing traditional music" class="size-full object-cover">
+                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.15.jpeg" alt="Drummers performing traditional music" class="size-full object-cover" loading="lazy" decoding="async">
                                             </div>
                                         </div>
                                         <div class="flex items-center justify-start sm:-mt-10 relative">
                                             <div class="rotate-6 bg-white p-2.5 shadow-1 w-full max-w-md aspect-[4/3] overflow-hidden">
-                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(4).jpeg" alt="Traditional cooking over an open fire" class="size-full object-cover wow fadeInUp" data-wow-delay="1s">
+                                                <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(4).jpeg" alt="Traditional cooking over an open fire" class="size-full object-cover wow fadeInUp" data-wow-delay="1s" loading="lazy" decoding="async">
                                             </div>
                                         </div>
                                     </div>
@@ -133,493 +109,101 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                         </div>
                     </section>
 
-                    <section class="destination-section lg:py-37.5 sm:py-25 py-18 relative overflow-hidden before:absolute before:inset-0 before:bg-black/50 before:z-1">
-  <div class="destination-bg bg-1"></div>
-  <div class="destination-bg bg-2"></div>
-  <div class="container relative z-1">
-      <div class="xl:mb-10 sm:mb-5 mb-2.5">
-          <h2 class="2xxl:text-10xl lg:text-8xl md:text-5xxl sm:text-4xl text-3xxl uppercase text-white">Destinations</h2>
-      </div>
-      <div class="row">
-          <div class="xl:w-1/3 w-full">
-              <div class="mb-10 relative after:absolute after:top-full after:right-[20%] after:w-px xl:after:h-100 after:h-60 after:bg-white/50 max-xl:after:hidden">
-                  <p class="xl:text-xl sm:text-lg text-sm font-medium text-white lg:mb-10 sm:mb-5 mb-2.5">Experience the Perfect Blend of Comfort and Nature, Crafted for Your Ultimate Escape.</p>
-                  <a href="tour-packages.php" class="btn btn-primary btn-hover light">
-                      <span>View All</span>
-                  </a>
-              </div>
-          </div>
-          <div class="xl:w-2/3 w-full">
-              <div class="grid grid-cols-12 gap-5">
-                  <div class="md:col-span-6 col-span-12">
-                      <div class="relative destination-card active" data-img="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16.jpeg">
-                          <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                              <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16.jpeg" alt="Wildebeest crossing a river" class="size-full object-cover">
-                          </div>
-                          <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                              <div class="flex-1">
-                                  <h3 class="text-2xl font-medium text-white max-w-50 uppercase mb-2.5">Masai Mara National Reserve</h3>
-                                  <span class="text-sm font-semibold uppercase text-white/50 duration-500 [.destination-card.active_&]:text-primary">Kenya, East Africa</span>
-                              </div>
-                              <div class="">
-                                  <a href="tour-packages.php" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
-                                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                          <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                          <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                      </svg>
-                                  </a>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-                  <div class="md:col-span-6 col-span-12">
-                      <div class="relative destination-card" data-img="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(2).jpeg">
-                          <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                              <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(2).jpeg" alt="Wildebeest on a safari track" class="size-full object-cover">
-                          </div>
-                          <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                              <div class="flex-1">
-                                  <h3 class="text-2xl font-medium text-white max-w-50 uppercase mb-2.5">Serengeti National Park</h3>
-                                  <span class="text-sm font-semibold uppercase text-white/50 duration-500 [.destination-card.active_&]:text-primary">Tanzania, East Africa</span>
-                              </div>
-                              <div class="">
-                                  <a href="tour-packages.php" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
-                                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                          <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                          <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                      </svg>
-                                  </a>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-                  <div class="md:col-span-6 col-span-12">
-                      <div class="relative destination-card" data-img="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(1).jpeg">
-                          <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                              <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16%20(1).jpeg" alt="Rhinoceros among flamingos at Lake Nakuru" class="size-full object-cover">
-                          </div>
-                          <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                              <div class="flex-1">
-                                  <h3 class="text-2xl font-medium text-white max-w-50 uppercase mb-2.5">Lake Nakuru National Park</h3>
-                                  <span class="text-sm font-semibold uppercase text-white/50 duration-500 [.destination-card.active_&]:text-primary">Kenya, East Africa</span>
-                              </div>
-                              <div class="">
-                                  <a href="tour-packages.php" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
-                                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                          <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                          <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                      </svg>
-                                  </a>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-                  <div class="md:col-span-6 col-span-12">
-                      <div class="relative destination-card" data-img="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.19.jpeg">
-                          <div class="relative overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                              <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.19.jpeg" alt="Scuba diver exploring the Indian Ocean" class="size-full object-cover">
-                          </div>
-                          <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                              <div class="flex-1">
-                                  <h3 class="text-2xl font-medium text-white max-w-50 uppercase mb-2.5">Zanzibar</h3>
-                                  <span class="text-sm font-semibold uppercase text-white/50 duration-500 [.destination-card.active_&]:text-primary">Tanzania, East Africa</span>
-                              </div>
-                              <div class="">
-                                  <a href="tour-packages.php" aria-label="View trip details" class="size-12.5 flex items-center justify-center rounded-full bg-primary transform xl:-translate-x-full xl:rotate-[-360deg] xl:opacity-0 [.destination-card.active_&]:translate-x-0 [.destination-card.active_&]:rotate-0 [.destination-card.active_&]:opacity-100">
-                                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                          <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                          <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                      </svg>
-                                  </a>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-  </div>
+                    <section class="destination-section home-destinations lg:py-37.5 sm:py-25 py-18 relative overflow-hidden">
+    <?php $destinations = array(
+        array('name' => 'Maasai Mara National Reserve', 'region' => 'Kenya, East Africa', 'image' => 'assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16.jpeg', 'slug' => 'maasai-mara-private-safari'),
+        array('name' => 'Serengeti National Park', 'region' => 'Tanzania, East Africa', 'image' => 'assets/images/serengeti1.jpg', 'slug' => 'maasai-mara-serengeti-migration'),
+        array('name' => 'Lake Nakuru National Park', 'region' => 'Kenya, East Africa', 'image' => 'assets/images/lake_nakuru.jpg', 'slug' => 'kenya-tanzania-budget-safari'),
+        array('name' => 'Zanzibar', 'region' => 'Tanzania, East Africa', 'image' => 'assets/images/stone_town.jpg', 'slug' => 'zanzibar-island-escape')
+    ); ?>
+    <div class="destination-bg bg-1 is-active" style="background-image: url('<?= tourEscape($destinations[0]['image']); ?>')" aria-hidden="true"></div>
+    <div class="destination-bg bg-2" aria-hidden="true"></div>
+    <div class="container relative z-1">
+        <h2 class="2xxl:text-10xl lg:text-8xl md:text-5xxl sm:text-4xl text-3xxl uppercase text-white xl:mb-10 sm:mb-5 mb-2.5">Destinations</h2>
+        <div class="row">
+            <div class="xl:w-1/3 w-full">
+                <div class="home-destination-intro">
+                    <p>Explore East Africa’s wildlife reserves, national parks and coastal escapes.</p>
+                    <a href="tour-packages.php" class="btn btn-primary btn-hover light"><span>Explore All Safaris</span></a>
+                </div>
+            </div>
+            <div class="xl:w-2/3 w-full">
+                <div class="home-destination-grid">
+                    <?php foreach ($destinations as $index => $destination): ?>
+                    <a class="destination-card home-destination-card<?= $index === 0 ? ' active' : ''; ?>" data-img="<?= tourEscape($destination['image']); ?>" href="trip-details.php?slug=<?= rawurlencode($destination['slug']); ?>" aria-label="View safari itinerary for <?= tourEscape($destination['name']); ?>">
+                        <img src="<?= tourEscape($destination['image']); ?>" alt="" loading="lazy" decoding="async">
+                        <div class="home-destination-caption">
+                            <div><h3><?= tourEscape($destination['name']); ?></h3><span><?= tourEscape($destination['region']); ?></span></div>
+                            <span class="home-destination-arrow" aria-hidden="true">→</span>
+                        </div>
+                    </a>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 
-                    <section class="lg:pt-40 lg:pb-45 sm:py-25 py-18 overflow-hidden">
+                    <section class="home-featured lg:pt-40 lg:pb-45 sm:py-25 py-18 overflow-hidden">
     <div class="container-left relative z-1">
-          <div class="lg:mb-10 sm:mb-5 mb-2.5">
-              <h2 class="2xxl:text-10xl lg:text-8xl md:text-5xxl sm:text-4xl text-3xxl uppercase font-medium headline">Upcoming Trips</h2>
-          </div>
-          <div class="row">
-              <div class="lg:w-[27%] w-full">
-                  <div class="mb-10 relative after:absolute after:top-full after:right-[20%] after:w-px xl:after:h-100 after:h-60 after:bg-black/50 max-lg:after:hidden">
-                      <p class="xl:text-xl sm:text-lg text-sm font-normal lg:mb-10 sm:mb-5 mb-2.5">Discover East Africa's iconic wildlife, mountain trails, crater landscapes, and Indian Ocean beaches on an unforgettable trip.</p>
-                      <a href="tour-packages.php" class="btn btn-primary btn-hover">
-                          <span>View All</span>
-                      </a>
-                  </div>
-              </div>
-              <div class="lg:w-[73%] w-full">
+        <div class="lg:mb-10 sm:mb-5 mb-2.5">
+            <h2 class="2xxl:text-10xl lg:text-8xl md:text-5xxl sm:text-4xl text-3xxl uppercase font-medium headline">Featured Safaris</h2>
+        </div>
+        <div class="row">
+            <div class="lg:w-[27%] w-full">
+                <div class="mb-10">
+                    <p class="xl:text-xl sm:text-lg text-sm lg:mb-10 sm:mb-5 mb-2.5">Discover handpicked East African journeys. Contact us to confirm dates and availability.</p>
+                    <a href="tour-packages.php" class="btn btn-primary btn-hover"><span>View All Safaris</span></a>
+                </div>
+            </div>
+            <div class="lg:w-[73%] w-full">
                 <div class="swiper tour-swiper">
                     <div class="swiper-wrapper">
+                        <?php foreach (array('maasai-mara-private-safari', 'maasai-mara-serengeti-migration', 'tanzania-photographic-safari', 'chimpanzee-gorilla-safari', 'zanzibar-island-escape', 'kenya-tanzania-budget-safari') as $slug): $tour = $homeTours[$slug]; ?>
                         <div class="swiper-slide">
                             <div class="relative tour-card">
-                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.30.jpeg" alt="Elephant beside a safari vehicle" class="size-full object-cover">
+                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:z-1 before:bg-linear-to-b before:from-transparent before:to-black/80">
+                                    <img src="<?= tourEscape($tour['image']); ?>" alt="" loading="lazy" decoding="async" class="size-full object-cover">
                                 </div>
-                                <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                                    <div class="flex-1">
-                                        <h3 class="text-2xxl font-medium text-white max-w-50 uppercase mb-2.5">Amboseli Elephant Trails</h3>
-                                    </div>
-                                    <div class="text-right">
-                                        <span class="block font-title text-2sm text-white uppercase mb-1">From</span>
-                                        <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
-                                    </div>
+                                <div class="home-featured-caption">
+                                    <h3><?= tourEscape($tour['title']); ?></h3>
+                                    <p><?= tourEscape($tour['duration']); ?> · <?= tourEscape($tour['destination']); ?></p>
+                                    <p class="home-featured-price"><?= tourEscape(tourPriceLabel($tour)); ?></p>
+                                    <a href="trip-details.php?slug=<?= rawurlencode($slug); ?>">View Itinerary <span aria-hidden="true">→</span></a>
                                 </div>
-                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
                             </div>
                         </div>
-                        <div class="swiper-slide">
-                            <div class="relative tour-card">
-                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.27.jpeg" alt="Safari traveler on the East African plains" class="size-full object-cover">
-                                </div>
-                                <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                                    <div class="flex-1">
-                                        <h3 class="text-2xxl font-medium text-white max-w-50 uppercase mb-2.5">Masai Mara Safari Drive</h3>
-                                    </div>
-                                    <div class="text-right">
-                                        <span class="block font-title text-2sm text-white uppercase mb-1">From</span>
-                                        <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
-                                    </div>
-                                </div>
-                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="relative tour-card">
-                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.37.jpeg" alt="Zebra in the savanna" class="size-full object-cover">
-                                </div>
-                                <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                                    <div class="flex-1">
-                                        <h3 class="text-2xxl font-medium text-white max-w-50 uppercase mb-2.5">Lake Nakuru Safari</h3>
-                                    </div>
-                                    <div class="text-right">
-                                        <span class="block font-title text-2sm text-white uppercase mb-1">From</span>
-                                        <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
-                                    </div>
-                                </div>
-                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="relative tour-card">
-                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.53.jpeg" alt="Pair of giraffes in East Africa" class="size-full object-cover">
-                                </div>
-                                <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                                    <div class="flex-1">
-                                        <h3 class="text-2xxl font-medium text-white max-w-50 uppercase mb-2.5">Serengeti Giraffe Trails</h3>
-                                    </div>
-                                    <div class="text-right">
-                                        <span class="block font-title text-2sm text-white uppercase mb-1">From</span>
-                                        <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
-                                    </div>
-                                </div>
-                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="relative tour-card">
-                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                                    <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.17.jpeg" alt="Elephants beneath an acacia tree at sunset" class="size-full object-cover">
-                                </div>
-                                <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                                    <div class="flex-1">
-                                        <h3 class="text-2xxl font-medium text-white max-w-50 uppercase mb-2.5">Tarangire Safari</h3>
-                                    </div>
-                                    <div class="text-right">
-                                        <span class="block font-title text-2sm text-white uppercase mb-1">From</span>
-                                        <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
-                                    </div>
-                                </div>
-                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="relative tour-card">
-                                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xxl before:absolute before:inset-0 before:bg-linear-to-b before:from-transparent before:to-black/60">
-                                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.19.jpeg" alt="Diver exploring Zanzibar's Indian Ocean waters" class="size-full object-cover">
-                                </div>
-                                <div class="absolute left-0 bottom-0 sm:p-7.5 p-4.5 flex items-center justify-between w-full">
-                                    <div class="flex-1">
-                                        <h3 class="text-2xxl font-medium text-white max-w-50 uppercase mb-2.5">Zanzibar Island Escape</h3>
-                                    </div>
-                                    <div class="text-right">
-                                        <span class="block font-title text-2sm text-white uppercase mb-1">From</span>
-                                        <span class="block font-title text-2xxl text-primary font-semibold">$199</span>
-                                    </div>
-                                </div>
-                                <a href="tour-packages.php" class="view-detail"> View<br>Details </a>
-                            </div>
-                        </div>
+                        <?php endforeach; ?>
                     </div>
                 </div>
-              </div>
-          </div>
-      </div>
+                <div class="home-carousel-controls">
+                    <button type="button" class="home-carousel-prev" aria-label="Previous featured safari">←</button>
+                    <button type="button" class="home-carousel-next" aria-label="Next featured safari">→</button>
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 
                     <section class="2xl:py-40 lg:py-30 sm:py-25 py-18 bg-light relative z-1 overflow-hidden">
     <div class="container">
-        <div class="row" id="masonry" data-masonry='{"percentPosition": true}'>
-            <div class="grid-sizer w-1/12"></div>
-            <div class="card-container xl:w-1/2 w-full mb-5">
-                <h2 class="2xxl:text-10xl lg:text-8xl md:text-5xxl sm:text-4xl text-3xxl uppercase lg:mb-7.5 headline">Popular Packages</h2>
-            </div>
-            <div class="card-container xl:w-1/2 w-full mb-5">
-                <div class="relative z-1 p-2.5 h-full duration-200 bg-white rounded-2xl md:flex group">
-                    <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-full sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                        <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.33.jpeg" alt="Lion in the Serengeti" class="size-full object-cover">
-                        <span class="absolute top-5 left-5 rounded-3xl text-xs font-medium px-2.5 py-1.5 bg-green text-secondary">Tanzania</span>
-                    </div>
-                    <div class="sm:p-7 sm:pe-5 sm:pb-5 p-4 relative flex flex-col w-full">
-                        <div class="mb-2.5 flex-1">
-                            <ul class="flex flex-wrap items-center gap-1.25 mb-1.5">
-                                <li class="font-semibold text-xs uppercase">6 Days</li>
-                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.php">5 Nights</a></li>
-                            </ul>
-                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.php" class="link-hover">Serengeti Migration Safari.</a></h3>
-                            <div class="flex items-center gap-1.5 mb-2.5">
-                                <ul class="flex items-center gap-0.75">
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                </ul>
-                                <span class="text-2sm">18 Reviews</span>
-                            </div>
-                            <p class="text-sm">Follow the Great Migration across the Serengeti's vast plains, home to abundant wildlife.</p>
-                        </div>
-                        <div class="flex items-center justify-between">
-                            <h4 class="text-2xxl">
-                                $1299
-                                <del class="text-base text-black/30 font-normal">$1500</del>
-                            </h4>
-                            <a href="tour-packages.php" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="card-container xl:w-1/2 w-full mb-5">
-                <div class="relative z-1 p-2.5 h-full duration-200 bg-white rounded-2xl md:flex group">
-                    <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-full sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                        <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.46.jpeg" alt="Rhinoceros at Lake Nakuru" class="size-full object-cover">
-                        <span class="absolute top-5 left-5 rounded-3xl text-xs font-medium px-2.5 py-1.5 bg-green text-secondary">Kenya</span>
-                    </div>
-                    <div class="sm:p-7 sm:pe-5 sm:pb-5 p-4 relative flex flex-col w-full">
-                        <div class="mb-2.5 flex-1">
-                            <ul class="flex flex-wrap items-center gap-1.25 mb-1.5">
-                                <li class="font-semibold text-xs uppercase">6 Days</li>
-                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.php">5 Nights</a></li>
-                            </ul>
-                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.php" class="link-hover">Lake Nakuru Rhino Safari.</a></h3>
-                            <div class="flex items-center gap-1.5 mb-2.5">
-                                <ul class="flex items-center gap-0.75">
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                </ul>
-                                <span class="text-2sm">18 Reviews</span>
-                            </div>
-                            <p class="text-sm">Spot rhinos, flamingos, and other wildlife along the shores of Kenya's Lake Nakuru.</p>
-                        </div>
-                        <div class="flex items-center justify-between">
-                            <h4 class="text-2xxl">
-                                $1299
-                                <del class="text-base text-black/30 font-normal">$1500</del>
-                            </h4>
-                            <a href="tour-packages.php" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="card-container xl:w-1/2 w-full mb-5">
-                <div class="relative z-1 p-2.5 h-full duration-200 bg-white rounded-2xl md:flex group">
-                    <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-full sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                        <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.12.05.jpeg" alt="Elephant herd on the savanna" class="size-full object-cover">
-                        <span class="absolute top-5 left-5 rounded-3xl text-xs font-medium px-2.5 py-1.5 bg-green text-secondary">Tanzania</span>
-                    </div>
-                    <div class="sm:p-7 sm:pe-5 sm:pb-5 p-4 relative flex flex-col w-full">
-                        <div class="mb-2.5 flex-1">
-                            <ul class="flex flex-wrap items-center gap-1.25 mb-1.5">
-                                <li class="font-semibold text-xs uppercase">6 Days</li>
-                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.php">5 Nights</a></li>
-                            </ul>
-                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.php" class="link-hover">Ngorongoro Crater Explorer.</a></h3>
-                            <div class="flex items-center gap-1.5 mb-2.5">
-                                <ul class="flex items-center gap-0.75">
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                </ul>
-                                <span class="text-2sm">18 Reviews</span>
-                            </div>
-                            <p class="text-sm">Discover the wildlife and dramatic volcanic scenery of Tanzania's Ngorongoro Crater.</p>
-                        </div>
-                        <div class="flex items-center justify-between">
-                            <h4 class="text-2xxl">
-                                $1299
-                                <del class="text-base text-black/30 font-normal">$1500</del>
-                            </h4>
-                            <a href="tour-packages.php" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="card-container xl:w-1/2 w-full mb-5">
-                <div class="relative z-1 p-2.5 h-full duration-200 bg-white rounded-2xl md:flex group">
-                    <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-full sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                        <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.19.jpeg" alt="Diver exploring Zanzibar's Indian Ocean waters" class="size-full object-cover">
-                        <span class="absolute top-5 left-5 rounded-3xl text-xs font-medium px-2.5 py-1.5 bg-green text-secondary">Tanzania</span>
-                    </div>
-                    <div class="sm:p-7 sm:pe-5 sm:pb-5 p-4 relative flex flex-col w-full">
-                        <div class="mb-2.5 flex-1">
-                            <ul class="flex flex-wrap items-center gap-1.25 mb-1.5">
-                                <li class="font-semibold text-xs uppercase">6 Days</li>
-                                <li class="font-semibold text-xs uppercase">/ <a href="tour-packages.php">5 Nights</a></li>
-                            </ul>
-                            <h3 class="xl:text-2xl text-xl uppercase mb-2.5"><a href="tour-packages.php" class="link-hover">Zanzibar Coast Escape.</a></h3>
-                            <div class="flex items-center gap-1.5 mb-2.5">
-                                <ul class="flex items-center gap-0.75">
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                    <li>
-                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M13.9635 5.29043C13.8718 4.99462 13.6204 4.78452 13.3229 4.75654L9.28214 4.37368L7.68431 0.47114C7.56649 0.185134 7.29817 0 7.00006 0C6.70194 0 6.43362 0.185134 6.31581 0.471809L4.71797 4.37368L0.676558 4.75654C0.379615 4.78519 0.128816 4.99462 0.0366354 5.29043C-0.0555451 5.58625 0.0295857 5.9107 0.254216 6.11523L3.30856 8.91042L2.40791 13.0504C2.342 13.3548 2.45523 13.6694 2.69727 13.852C2.82737 13.9501 2.97958 14 3.13307 14C3.26541 14 3.39668 13.9628 3.5145 13.8892L7.00006 11.7154L10.4843 13.8892C10.7393 14.0493 11.0607 14.0347 11.3022 13.852C11.5444 13.6689 11.6575 13.3541 11.5916 13.0504L10.6909 8.91042L13.7453 6.11579C13.9699 5.9107 14.0557 5.5868 13.9635 5.29043Z" fill="#FF7836"/>
-                                        </svg>
-                                    </li>
-                                </ul>
-                                <span class="text-2sm">18 Reviews</span>
-                            </div>
-                            <p class="text-sm">Unwind on Zanzibar's white-sand beaches and explore its rich Swahili culture.</p>
-                        </div>
-                        <div class="flex items-center justify-between">
-                            <h4 class="text-2xxl">
-                                $1299
-                                <del class="text-base text-black/30 font-normal">$1500</del>
-                            </h4>
-                            <a href="tour-packages.php" aria-label="View trip Packages" class="size-12.5 flex items-center justify-center rounded-full bg-primary">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M5 12H19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M12 5L19 12L12 19" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="card-container xl:w-1/2 w-full mb-5">
-                <a href="tour-packages.php" class="bg-white rounded-xxl flex items-center justify-center p-10 size-full sm:min-h-47.5 min-h-25">
-                    <h4 class="sm:text-4xxl text-2xxl text-center">View All Packages</h4>
+        <h2 class="2xxl:text-10xl lg:text-8xl md:text-5xxl sm:text-4xl text-3xxl uppercase lg:mb-7.5 headline">Popular Packages</h2>
+        <div class="home-packages">
+            <?php foreach (array('maasai-mara-serengeti-safari', 'maasai-mara-lake-naivasha', 'tanzania-photographic-safari', 'zanzibar-island-escape') as $slug): $tour = $homeTours[$slug]; ?>
+            <article class="home-package">
+                <a href="trip-details.php?slug=<?= rawurlencode($slug); ?>" class="home-package-image" aria-label="View <?= tourEscape($tour['title']); ?>">
+                    <img src="<?= tourEscape($tour['image']); ?>" alt="" loading="lazy" decoding="async">
                 </a>
-            </div>
+                <div class="home-package-body">
+                    <p class="home-package-meta"><?= tourEscape($tour['destination']); ?> · <?= tourEscape($tour['duration']); ?></p>
+                    <h3><a href="trip-details.php?slug=<?= rawurlencode($slug); ?>" class="link-hover"><?= tourEscape($tour['title']); ?></a></h3>
+                    <p><?= tourEscape(tourPriceLabel($tour)); ?></p>
+                    <a href="trip-details.php?slug=<?= rawurlencode($slug); ?>" class="home-package-link">View Itinerary <span aria-hidden="true">→</span></a>
+                </div>
+            </article>
+            <?php endforeach; ?>
         </div>
+        <a href="tour-packages.php" class="btn btn-primary btn-hover mt-5"><span>View All Packages</span></a>
     </div>
 </section>
 
@@ -639,7 +223,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/restaurant.jpg" alt="Local dining and restaurants" class="size-full object-cover">
+                            <img src="assets/images/restaurant.jpg" alt="Local dining and restaurants" class="size-full object-cover" loading="lazy" decoding="async">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Restaurants</h3>
@@ -650,7 +234,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/sights-to-see.jpg" alt="Sightseeing and iconic landmarks" class="size-full object-cover">
+                            <img src="assets/images/sights-to-see.jpg" alt="Sightseeing and iconic landmarks" class="size-full object-cover" loading="lazy" decoding="async">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Sightseeing</h3>
@@ -663,7 +247,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/lodge.jpg" alt="Safari lodges and places to stay" class="size-full object-cover">
+                            <img src="assets/images/lodge.jpg" alt="Safari lodges and places to stay" class="size-full object-cover" loading="lazy" decoding="async">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Where to Stay</h3>
@@ -674,7 +258,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                   <div class="lg:w-2/5 md:w-1/2 w-full mb-5">
                     <div class="p-5 rounded-2lg bg-[#F2EFEA]">
                         <div class="relative overflow-hidden rounded-2lg">
-                            <img src="assets/images/maasai_market.jpg" alt="Local shops and boutiques" class="size-full object-cover">
+                            <img src="assets/images/maasai_market.jpg" alt="Local shops and boutiques" class="size-full object-cover" loading="lazy" decoding="async">
                         </div>
                         <div class="pb-2.5 pt-4 px-7.5 text-center">
                             <h3 class="text-2xl font-medium mb-2.5 uppercase">Shops & Boutiques</h3>
@@ -699,7 +283,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait1.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
+                                <img src="assets/images/portrait1.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -718,7 +302,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait2.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
+                                <img src="assets/images/portrait2.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -737,7 +321,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait3.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
+                                <img src="assets/images/portrait3.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -756,7 +340,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait1.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
+                                <img src="assets/images/portrait1.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -775,7 +359,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait2.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
+                                <img src="assets/images/portrait2.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -794,7 +378,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     <div class="swiper-slide">
                         <div class="flex items-center justify-between max-lg:flex-col max-lg:gap-5">
                             <div class="relative overflow-hidden rounded-full md:border-10 border-4 border-white md:min-w-78.75 md:size-78.75 sm:min-w-60 sm:size-60 min-w-40 size-40">
-                                <img src="assets/images/portrait3.jpeg" alt="Client testimonial portrait" class="size-full object-cover">
+                                <img src="assets/images/portrait3.jpeg" alt="Client testimonial portrait" class="size-full object-cover" loading="lazy" decoding="async">
                             </div>
                             <div class="2xl:ps-16.5 2xl:ms-16.5 lg:ps-10 lg:ms-10 lg:pe-20 max-lg:px-5 max-lg:text-center relative before:absolute before:inset-y-0 before:left-0 before:w-px before:h-full before:bg-black/30 lg:before:block before:hidden">
                                 <div class="sm:mb-7.5 mb-4 max-lg:text-center">
@@ -816,32 +400,32 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait1.jpeg" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait1.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait2.jpeg" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait2.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait3.jpeg" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait3.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait1.jpeg" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait1.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait2.jpeg" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait2.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="relative overflow-hidden rounded-full size-15.25 min-w-15.25 border-[3px] border-transparent [.swiper-slide.swiper-slide-thumb-active_&]:border-[#E6E6E6]">
-                            <img src="assets/images/portrait3.jpeg" class="size-full object-cover" alt="">
+                            <img src="assets/images/portrait3.jpeg" class="size-full object-cover" alt="" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
@@ -867,7 +451,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
           <div class="lg:w-2/3 w-full">
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.33.jpeg" alt="Lion resting in the East African savanna" class="size-full object-cover">
+                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.11.33.jpeg" alt="Lion resting in the East African savanna" class="size-full object-cover" loading="lazy" decoding="async">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
@@ -876,7 +460,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1">
+                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
                           <ul class="flex items-center gap-2.5">
                             <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>
@@ -893,7 +477,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
             </div>
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.12.05.jpeg" alt="Elephant herd walking across the East African savanna" class="size-full object-cover">
+                    <img src="assets/images/WhatsApp%20Image%202026-10-25%20at%2010.12.05.jpeg" alt="Elephant herd walking across the East African savanna" class="size-full object-cover" loading="lazy" decoding="async">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
@@ -902,7 +486,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1">
+                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
                           <ul class="flex items-center gap-2.5">
                             <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>
@@ -919,7 +503,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
             </div>
             <div class="relative z-1 duration-200 md:pb-5 border-b border-black/15 md:flex group mb-5">
                 <div class="rounded-xxl xl:w-73.75 md:w-62.5 w-full xl:min-w-73.75 md:min-w-62.5 min-w-full md:h-auto sm:h-62.5 h-50 relative overflow-hidden before:absolute before:top-0 before:-left-[75%] before:z-0 before:block before:w-1/2 before:h-full before:skew-x-[-25deg] before:bg-linear-(--img-hover-gradient) group-hover:before:animate-dzShine">
-                    <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16.jpeg" alt="Wildebeest crossing a river on the Maasai Mara and Serengeti plains" class="size-full object-cover">
+                    <img src="assets/images/WhatsApp%20Image%202026-11-12%20at%2013.26.16.jpeg" alt="Wildebeest crossing a river on the Maasai Mara and Serengeti plains" class="size-full object-cover" loading="lazy" decoding="async">
                 </div>
                 <div class="md:ps-7.5 py-2.5 md:pe-0 relative flex flex-col">
                     <div class="mb-2.5 flex-1">
@@ -928,7 +512,7 @@ after:absolute after:-bottom-47.5 lg:after:-left-72.5 after:left-0 after:size-fu
                     </div>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
-                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1">
+                          <img src="assets/images/logo/logo3.png" alt="Terebinth Safaris" class="size-10 rounded-full object-contain bg-white p-1" loading="lazy" decoding="async">
                           <ul class="flex items-center gap-2.5">
                             <li class="text-base text-black/40 ">By <a href="blog.php" class="text-black">Admin</a></li>
                             <li class="text-base text-black/40 ">|  25 Jun 2025</li>
