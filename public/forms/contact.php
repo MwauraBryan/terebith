@@ -102,6 +102,15 @@ $email = trim(is_string($_POST['email'] ?? null) ? $_POST['email'] : '');
 $phone = trim(is_string($_POST['phone'] ?? null) ? $_POST['phone'] : '');
 $subject = trim(is_string($_POST['subject'] ?? null) ? $_POST['subject'] : '');
 $message = trim(is_string($_POST['message'] ?? null) ? $_POST['message'] : '');
+$travelMonth = trim(is_string($_POST['travel_month'] ?? null) ? $_POST['travel_month'] : '');
+$groupSize = trim(is_string($_POST['group_size'] ?? null) ? $_POST['group_size'] : '');
+
+if ($travelMonth !== '' && !preg_match('/^\d{4}-(0[1-9]|1[0-2])$/', $travelMonth)) {
+    contactFormRespond(0, 'Choose a valid travel month or leave it blank.', 422);
+}
+if ($groupSize !== '' && (!ctype_digit($groupSize) || (int) $groupSize < 1 || (int) $groupSize > 999)) {
+    contactFormRespond(0, 'Enter a group size between 1 and 999, or leave it blank.', 422);
+}
 
 if ($name === '' || strlen($name) > 120 || preg_match('/[\r\n]/', $name)) {
     contactFormRespond(0, 'Enter your name using no more than 120 characters.', 422);
@@ -172,10 +181,13 @@ try {
         . '<p><strong>Email:</strong> ' . $escape($email) . '</p>'
         . '<p><strong>Phone:</strong> ' . $escape($phone !== '' ? $phone : 'Not provided') . '</p>'
         . '<p><strong>Subject:</strong> ' . $escape($subject) . '</p>'
+        . '<p><strong>Preferred travel month:</strong> ' . $escape($travelMonth !== '' ? $travelMonth : 'Not provided') . '</p>'
+        . '<p><strong>Group size:</strong> ' . $escape($groupSize !== '' ? $groupSize : 'Not provided') . '</p>'
         . '<p><strong>Message:</strong><br>' . nl2br($escape($message), false) . '</p>';
     $mail->AltBody = "Name: {$name}\nEmail: {$email}\nPhone: "
         . ($phone !== '' ? $phone : 'Not provided')
-        . "\nSubject: {$subject}\n\n{$message}";
+        . "\nSubject: {$subject}\nPreferred travel month: " . ($travelMonth !== '' ? $travelMonth : 'Not provided')
+        . "\nGroup size: " . ($groupSize !== '' ? $groupSize : 'Not provided') . "\n\n{$message}";
     $mail->send();
 } catch (\PHPMailer\PHPMailer\Exception $exception) {
     error_log('Contact form email delivery failed: ' . $exception->getMessage());
