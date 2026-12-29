@@ -1,86 +1,87 @@
-<?php
+﻿<?php
+require_once __DIR__ . '/includes/tour-catalog.php';
+$tours = loadTourCatalog();
+$selected = isset($_GET['tour']) && is_string($_GET['tour']) ? $_GET['tour'] : '';
+$tourSlugs = array_column($tours, 'slug');
+if (!in_array($selected, $tourSlugs, true)) {
+    $selected = '';
+}
 require __DIR__ . '/includes/head.php';
 ?>
 <body>
-    <div class="page-wraper">
-
-        <div id="loading-area" class="pxl-loader style-3">
-      <div class="loading-dot-spinner">
-            <div class="loading-dot"></div>
-        </div>
-    </div>
-
-        <div id="smooth-wrapper">
-            <div id="smooth-content">
-                <main class="page-content">
-                    <div class="sm:h-screen h-full overflow-auto bg-no-repeat bg-center flex justify-center items-center bg-cover after:absolute after:inset-0 after:bg-white/10 after:backdrop-blur-sm" style="background-image: url(assets/images/background/bg4.png);">
-                        <div class="relative z-1 bg-white rounded-2xl sm:p-10 sm:pb-14.5 px-5 py-7.5 w-full max-w-181.25 m-4">
-                            <div class="mb-7.5">
-                                <h3 class="xl:text-[38px] lg:text-4xxl sm:text-4xl text-3xl font-bold leading-none headline mb-5">Booking for a Grand World Tour</h3>
-                            </div>
-                            <form action="#">
-                                <div class="grid grid-cols-12 gap-5">
-                                    <div class="sm:col-span-6 col-span-12">
-                                        <div class="mb-1.25">
-                                            <label for="fullname" class="block sm:text-lg text-base mb-1.5">Name*</label>
-                                            <input type="text" name="fullname" id="fullname" placeholder="Your name..." class="py-2.5 px-3.5 text-lg bg-black/5 rounded-lg font-normal h-11.25 w-full">
-                                        </div>
+<div class="page-wraper">
+    <?php require __DIR__ . '/includes/site-header.php'; ?>
+    <div id="smooth-wrapper"><div id="smooth-content">
+        <main class="page-content booking-page">
+            <section class="booking-layout">
+                <div class="container">
+                    <header class="booking-intro">
+                        <p class="booking-kicker">Terebinth Safaris</p>
+                        <h1>Plan your safari booking</h1>
+                        <p>Choose your safari and share your travel details. Review your information before continuing.</p>
+                    </header>
+                    <div class="booking-card">
+                        <ol class="booking-steps" aria-label="Booking steps">
+                            <li data-step="details" aria-current="step">1. Travel details</li>
+                            <li data-step="review">2. Review</li>
+                        </ol>
+                        <form id="booking-form">
+                            <div id="booking-details">
+                                <h2>Travel details</h2>
+                                <p>Fields marked * are required.</p>
+                                <div class="booking-fields">
+                                    <div class="booking-field booking-wide">
+                                        <label for="booking-tour">Safari package*</label>
+                                        <select id="booking-tour" name="tour" required>
+                                            <option value="">Choose a package</option>
+                                            <?php foreach ($tours as $tour): ?>
+                                                <option value="<?= tourEscape($tour['slug']); ?>" <?= $selected === $tour['slug'] ? 'selected' : ''; ?>><?= tourEscape($tour['title']); ?></option>
+                                            <?php endforeach; ?>
+                                        </select>
                                     </div>
-                                    <div class="sm:col-span-6 col-span-12">
-                                        <div class="mb-1.25">
-                                            <label for="phonenumber" class="block sm:text-lg text-base mb-1.5">Phone*</label>
-                                            <input type="number" name="phonenumber" id="phonenumber" placeholder="Phone..." class="py-2.5 px-3.5 text-lg bg-black/5 rounded-lg font-normal h-11.25 w-full">
-                                        </div>
+                                    <div class="booking-field">
+                                        <label for="booking-date">Preferred start date*</label>
+                                        <input type="date" id="booking-date" name="date" required min="<?= date('Y-m-d'); ?>">
                                     </div>
-                                    <div class="sm:col-span-6 col-span-12">
-                                        <div class="mb-1.25">
-                                            <label for="emailaddress1" class="block sm:text-lg text-base mb-1.5">Email Address*</label>
-                                            <input type="email" name="emailaddress1" id="emailaddress1" placeholder="Email..." class="py-2.5 px-3.5 text-lg bg-black/5 rounded-lg font-normal h-11.25 w-full">
-                                        </div>
+                                    <div class="booking-field">
+                                        <label for="booking-travelers">Travelers*</label>
+                                        <input type="number" id="booking-travelers" name="travelers" required min="1" max="99" step="1" value="1">
                                     </div>
-                                    <div class="sm:col-span-6 col-span-12">
-                                        <div class="mb-1.25">
-                                            <label for="Destination" class="block sm:text-lg text-base mb-1.5">Destination*</label>
-                                            <div class="relative custom-select">
-                                                <div>
-                                                    <select name="dzOther[Services]" class="dynamic-select" id="sortingSelect">
-                                                        <option value="Jaipur">Jaipur</option>
-                                                        <option value="Goa">Goa</option>
-                                                        <option value="kerala">kerala</option>
-                                                        <option value="Manali">Manali</option>
-                                                    </select>
-                                                </div>
-                                            </div>
-                                        </div>
+                                    <div class="booking-field">
+                                        <label for="booking-name">Full name*</label>
+                                        <input id="booking-name" name="name" required maxlength="120" autocomplete="name">
                                     </div>
-                                    <div class="col-span-12">
-                                        <div class="mb-4.5">
-                                            <label for="Comments" class="block text-lg mb-1.5">Message*</label>
-                                            <textarea placeholder="Write your message..." name="Comments" id="Comments" class="py-2.5 px-3.5 text-lg bg-black/5 rounded-lg font-normal min-h-50 size-full"></textarea>
-                                        </div>
+                                    <div class="booking-field">
+                                        <label for="booking-email">Email address*</label>
+                                        <input type="email" id="booking-email" name="email" required maxlength="254" autocomplete="email">
                                     </div>
-                                    <div class="col-span-12">
-                                        <button name="submit" type="submit" value="Submit" class="btn btn-primary btn-hover w-full justify-center">
-                                            <span>Submit Now</span>
-                                        </button>
+                                    <div class="booking-field booking-wide">
+                                        <label for="booking-phone">Phone number*</label>
+                                        <input type="tel" id="booking-phone" name="phone" required maxlength="40" autocomplete="tel" placeholder="Include country code">
+                                    </div>
+                                    <div class="booking-field booking-wide">
+                                        <label for="booking-notes">Additional requests (optional)</label>
+                                        <textarea id="booking-notes" name="notes" maxlength="1500" rows="4"></textarea>
                                     </div>
                                 </div>
-                            </form>
-                        </div>
+                                <button class="btn btn-primary btn-hover" type="submit" disabled id="booking-next"><span>Review details</span></button>
+                                <noscript><p>JavaScript is needed to review your booking details.</p></noscript>
+                            </div>
+                            <section id="booking-review" hidden aria-labelledby="booking-review-heading">
+                                <h2 id="booking-review-heading" tabindex="-1">Review your details</h2>
+                                <dl id="booking-summary"></dl>
+                                <p class="booking-notice">Booking submission and payment will be available when the booking service is connected. No booking has been made.</p>
+                                <button class="btn btn-primary btn-hover" id="booking-edit" type="button"><span>Edit details</span></button>
+                            </section>
+                        </form>
                     </div>
-                </main>
-            </div>
-        </div>
-
-    </div>
-
-    <button id="scrollProgress" title="Scroll to top"
-    class="fixed z-999 right-5 bottom-5 size-10 rounded-full bg-bodybg text-white cursor-pointer opacity-0 pointer-events-none duration-500 flex items-center justify-center shadow-1">
-    <span class="icon text-xs relative z-1 text-secondary"><i class="fa-solid fa-chevron-up"></i></span>
-    <svg class="absolute top-0 left-0 -rotate-90" width="40" height="40">
-        <circle cx="20" cy="20" r="17" stroke="#000" stroke-width="2" fill="none"
-            stroke-linecap="round" stroke-dasharray="100.53" stroke-dashoffset="100.53"></circle>
-    </svg>
-</button>
-    
-    <?php require __DIR__ . '/includes/site-scripts.php'; ?>
+                </div>
+            </section>
+        </main>
+        <?php require __DIR__ . '/includes/site-footer.php'; ?>
+    </div></div>
+</div>
+<?php require __DIR__ . '/includes/site-scripts.php'; ?>
+<script src="assets/js/booking.js" defer></script>
+</body>
+</html>

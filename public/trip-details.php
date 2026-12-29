@@ -96,7 +96,7 @@ $detailImage = $tour === null ? null : tourDetailImageSources($tour);
                                     <?php if (!empty($tour['priceNote'])): ?>
                                         <p class="text-sm"><?= tourEscape($tour['priceNote']); ?></p>
                                     <?php endif; ?>
-                                    <a href="mailto:info@terebinth-safaris.com?subject=<?= rawurlencode('Inquiry: ' . $tour['title']); ?>" class="btn btn-primary btn-hover"><span>Ask about this safari</span></a>
+                                    <a href="book-now.php?tour=<?= rawurlencode($tour['slug']); ?>" class="btn btn-primary btn-hover"><span>Plan this booking</span></a>
                                 </div>
                             </div>
                         </div>

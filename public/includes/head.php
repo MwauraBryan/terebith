@@ -67,6 +67,9 @@ $robotsDirective = $canonicalUrl === null ? 'noindex, follow' : 'index, follow';
     <link rel="preload" href="assets/icons/feather/css/iconfont.css" onload="this.rel='stylesheet'" as="style">
     <link rel="preload" href="assets/vendor/swiper/swiper-bundle.min.css" onload="this.rel='stylesheet'" as="style">
     <link rel="stylesheet" href="assets/css/style.css">
+    <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'book-now.php'): ?>
+        <link rel="stylesheet" href="assets/css/booking.css">
+    <?php endif; ?>
     <?php if (basename($_SERVER['SCRIPT_NAME'] ?? '') === 'index.php'): ?>
         <link rel="stylesheet" href="assets/css/home-refinements.css">
     <?php endif; ?>
